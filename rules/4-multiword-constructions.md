@@ -9,7 +9,7 @@
 | K263 | mixed / preposed (8 verbs) | D158: both orders occur in the corpus, mostly preposed; preposed is standard, inside is +Var. | ronayene: nêronano; imperative bironetadayene: nêtadano; imperative bitadeageyrayene: nêageyreno; imperative biageyre | ronayene: ronênano (+Variant=Yes)ronayene: rone (+Variant=Yes+Source=Kirkan)tadayene: tanêdano (+Variant=Yes)tadayene: tabide (+Variant=Yes)vb. |
 | K264 | mixed / inside (4 verbs) | D158: both orders occur in the corpus, mostly inside; inside is standard, preposed is +Var. | dekerdene: denêkeno; imperative dekereroniştene: ronênişeno; imperative bironişewedaritene: wenêdareno; imperative webidare | dekerdene: denêkero (+Variant=Yes+Dialect=Yes+Dialect=Modan)dekerdene: nêdekeno (+Variant=Yes)dekerdene: deke (+Variant=Yes+Source=Kirkan)roniştene: ronênişo (+Variant=Yes+Dialect=Yes+Dialect=Modan)vb. |
 | K265 | lexicalized / inside (1 verb) | D158: Kundo's decision (denêkewî standard): the negative prefix goes inside even when the verb is lexicalized. | dekewtene: denêkeweno; imperative dekewe | dekewtene: denêkewo (+Variant=Yes+Dialect=Yes+Dialect=Modan)dekewtene: nêdekeweno (+Variant=Yes) |
-| K266 | detached preverb rule | D159: finds a preverb + verb pair written apart and analyses it as a preverbal verb (onfiil_ayrik_kurallar.tsv). Does not change the analyzer. |  |  |
+| K266 | detached preverb rule | D159: finds a preverb + verb pair written apart and analyses it as a preverbal verb. Does not change the analyzer. |  |  |
 | K267 | confidence: medium | preverb follows the verb, other words may intervene | kewt ta → takewtenevazeno ra → rawuştenebiverde ra → raverdayene |  |
 | K268 | confidence: low | preverb is homographic (may also be an adposition) | benê ra → rabîyenekeno a → akerdenebî ra → rabîyene |  |
 | K269 | confidence: high | preverb immediately follows the verb, no sentence boundary | darnena we → wedarnayenedarîyaya we → wedarîyayenedana we → wedayene |  |
@@ -39,17 +39,17 @@
 | K283 | noun before adposition: inanimate / indefinite / usual | direct form before an adposition | dest de, wext de, ca de |  |
 | K284 | noun before adposition: source support / - | before an adposition: - | Windfuhr (ed.) 2009, Zazaki chapter (Paul), pp. 568-569, Table 9.17: masculine singular inanimate nouns are always direct before -di(r), mostly direct before -a and -ra, tend to be direct in allative use; animates are oblique everywhere |  |
 | K285 | noun before adposition: lexc implementation / - | before an adposition: - | for inanimates the direct form is primary and the oblique a variant; animacy/definiteness will be added to the lexicon later |  |
-| K286 | adposition class: clitic adposition (oblique noun + adposition, no ezafe) | class rule (edat_sinif.tsv) | a, de, ro, ra |  |
-| K287 | adposition class: preposition (uninflected) | class rule (edat_sinif.tsv) | bahdê, seba, sey, heta, hetanî |  |
-| K288 | adposition class: preposition (takes oblique; ezafe rare) | class rule (edat_sinif.tsv) | bê, bi |  |
-| K289 | adposition class: ezafe noun-adposition (noun-like: serê, verê, mîyanê; may then take ra/de) | class rule (edat_sinif.tsv) | mîyan, ser, ver, cêr, dime |  |
-| K290 | adposition class: clitic adposition (uninflected) | class rule (edat_sinif.tsv) | rê |  |
-| K291 | adposition class: ezafe noun-adposition (noun-like: gore + ê) | class rule (edat_sinif.tsv) | gore (goreyê) |  |
-| K292 | adposition class: locative adverb (inside/there), not an adposition; Kundo 2026-12-17; see yer_adverbi_tede_tey.tsv | class rule (edat_sinif.tsv) | tede |  |
-| K293 | adposition class: ci + ra fusion, not regular; separate lemma, not rule-generated | class rule (edat_sinif.tsv) | cira |  |
-| K294 | adposition class: ezafe noun-adposition (noun-like: outside; Kundo 2026-12-17) | class rule (edat_sinif.tsv) | tever |  |
-| K295 | adposition class: ezafe noun-adposition (noun-like) | class rule (edat_sinif.tsv) | hetê |  |
-| K296 | adposition class: two-part | class rule (edat_sinif.tsv) | bi...ra, bi...wa/ya/a, bi...bê, a...ra, beyntarê...de |  |
+| K286 | adposition class: clitic adposition (oblique noun + adposition, no ezafe) | class rule (adpositions.tsv) | a, de, ro, ra |  |
+| K287 | adposition class: preposition (uninflected) | class rule (adpositions.tsv) | bahdê, seba, sey, heta, hetanî |  |
+| K288 | adposition class: preposition (takes oblique; ezafe rare) | class rule (adpositions.tsv) | bê, bi |  |
+| K289 | adposition class: ezafe noun-adposition (noun-like: serê, verê, mîyanê; may then take ra/de) | class rule (adpositions.tsv) | mîyan, ser, ver, cêr, dime |  |
+| K290 | adposition class: clitic adposition (uninflected) | class rule (adpositions.tsv) | rê |  |
+| K291 | adposition class: ezafe noun-adposition (noun-like: gore + ê) | class rule (adpositions.tsv) | gore (goreyê) |  |
+| K292 | adposition class: locative adverb (inside/there), not an adposition; Kundo 2026-12-17 | class rule (adpositions.tsv) | tede |  |
+| K293 | adposition class: ci + ra fusion, not regular; separate lemma, not rule-generated | class rule (adpositions.tsv) | cira |  |
+| K294 | adposition class: ezafe noun-adposition (noun-like: outside; Kundo 2026-12-17) | class rule (adpositions.tsv) | tever |  |
+| K295 | adposition class: ezafe noun-adposition (noun-like) | class rule (adpositions.tsv) | hetê |  |
+| K296 | adposition class: two-part | class rule (adpositions.tsv) | bi...ra, bi...wa/ya/a, bi...bê, a...ra, beyntarê...de |  |
 | K297 | fused form: adverb | D140: most fused adpositions are adverbs or preverbs, not ADP | pêra = pê ra, têde = tê de |  |
 | K298 | fused form: de-ezafe | D174 (Kundo): an inserted d is de-ezafe; base + -dê ezafe | verdê = ver + de-izafe (-dê), mîyandê = mîyan + de-izafe (-dê) |  |
 | K299 | fused form: attached spelling | base + adposition; Bingöl 2026, p. 52 | verra = ver ra, cayode = cayo de |  |

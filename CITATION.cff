@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "ZzaMorph: a rule-based morphological analyzer and generator for Zazaki"
+title: "ZzaMorph: a finite-state morphological analyzer and generator for Zazaki"
 type: software
 authors:
   - family-names: Yildizhan

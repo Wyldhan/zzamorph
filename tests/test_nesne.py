@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests gold_nesne.tsv cells (1st/2nd person object, sourced) against forms_verbs.tsv. Usage: python3 -I test_nesne.py"""
+"""Tests gold_object.tsv cells (1st/2nd person object, sourced) against forms_verbs.tsv. Usage: python3 -I test_nesne.py"""
 import csv,os,sys
 h=os.path.dirname(os.path.abspath(__file__))
 rd=lambda n:list(csv.DictReader(open(os.path.join(h,n),encoding='utf-8'),delimiter='\t'))

@@ -25,7 +25,7 @@
 | K374 | şîyene prs.pl | Kundo 2026-12-17 (add forms frequent in the corpus): corpus: şonê 2319; standard şinê 2074 | şonê / nêşonê |  |
 | K375 | ewnîyayene imp.2sg | D144 (Kundo 2026-12-18): old generation, standard biewnîye; corpus rank biewnî 661, meewnî 11227 | biewnî / meewnî |  |
 | K376 | ewnîyayene imp.2pl | D144: old negative meewnîyê, standard mewnîyê | biewnîyê / meewnîyê |  |
-| K377 | nîyadayene imp.2sg | D145: negative nîyamede is now standard (istisna.tsv); D144 (Kundo 2026-12-18): old generation, standard nîyade; corpus rank nîyamede 3331, nîyabide 6974 | nîyabide |  |
+| K377 | nîyadayene imp.2sg | D145: negative nîyamede is now standard (exceptions.tsv); D144 (Kundo 2026-12-18): old generation, standard nîyade; corpus rank nîyamede 3331, nîyabide 6974 | nîyabide |  |
 | K378 | nîyadayene imp.2pl | D145: negative nîyamedê is now standard; D144: old generation, standard nîyadê | nîyabidê |  |
 | K379 | kerdene sbj.pl | D146 MEB Kurdî 5–8 (Yıldırım 2012): short subjunctive stem bik-/nêk- + -îy (Kurdî 7 p. 11 "ganî ma … bikîy"; "kay nêkîy") | bikîy / nêkîy |  |
 | K380 | kerdene imp.2pl | D146 MEB Kurdî 5–8 (Yıldırım 2012): short stem + -în ("şirove bikîn") | bikîn |  |
@@ -65,26 +65,26 @@
 | K414 | wurzayene prs.1sg | D147 MEB Kurdî 5–8 (Yıldırım 2012): werz- stem (Kurdî 8 p. 68) | werzena |  |
 | K415 | wurzayene prs.3sgm | D147 MEB Kurdî 5–8 (Yıldırım 2012): werz- stem | werzeno |  |
 | K416 | wurzayene prs.pl | D147 MEB Kurdî 5–8 (Yıldırım 2012): werz- stem | werzenê |  |
-| K417 | akewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | akewtîbî / anêkewtîbî |  |
-| K418 | çerdene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | çerdîbî / nêçerdîbî |  |
-| K419 | dekewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | dekewtîbî / denêkewtîbî |  |
-| K420 | deniştene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | deniştîbî / denêniştîbî |  |
-| K421 | kewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | kewtîbî / nêkewtîbî |  |
-| K422 | mendene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | mendîbî / nêmendîbî |  |
-| K423 | merdene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | merdîbî / nêmerdîbî |  |
-| K424 | niştene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | niştîbî / nêniştîbî |  |
-| K425 | pakewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | pakewtîbî / panêkewtîbî |  |
-| K426 | paniştene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | paniştîbî / panêniştîbî |  |
-| K427 | pêkewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | pêkewtîbî / pênêkewtîbî |  |
-| K428 | rakewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | rakewtîbî / ranêkewtîbî |  |
-| K429 | rokewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | rokewtîbî / ronêkewtîbî |  |
-| K430 | roniştene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | roniştîbî / ronêniştîbî |  |
-| K431 | takewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | takewtîbî / tanêkewtîbî |  |
-| K432 | têkewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | têkewtîbî / tênêkewtîbî |  |
-| K433 | vindetene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | vindetîbî / nêvindetîbî |  |
-| K434 | wegirewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | wegirewtîbî / wenêgirewtîbî |  |
-| K435 | weniştene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | weniştîbî / wenêniştîbî |  |
-| K436 | wutene plp.3sgm | Karî table (allomorph), D29; D187: moved from istisna.tsv | wutîbî / nêwutîbî |  |
+| K417 | akewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | akewtîbî / anêkewtîbî |  |
+| K418 | çerdene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | çerdîbî / nêçerdîbî |  |
+| K419 | dekewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | dekewtîbî / denêkewtîbî |  |
+| K420 | deniştene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | deniştîbî / denêniştîbî |  |
+| K421 | kewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | kewtîbî / nêkewtîbî |  |
+| K422 | mendene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | mendîbî / nêmendîbî |  |
+| K423 | merdene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | merdîbî / nêmerdîbî |  |
+| K424 | niştene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | niştîbî / nêniştîbî |  |
+| K425 | pakewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | pakewtîbî / panêkewtîbî |  |
+| K426 | paniştene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | paniştîbî / panêniştîbî |  |
+| K427 | pêkewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | pêkewtîbî / pênêkewtîbî |  |
+| K428 | rakewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | rakewtîbî / ranêkewtîbî |  |
+| K429 | rokewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | rokewtîbî / ronêkewtîbî |  |
+| K430 | roniştene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | roniştîbî / ronêniştîbî |  |
+| K431 | takewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | takewtîbî / tanêkewtîbî |  |
+| K432 | têkewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | têkewtîbî / tênêkewtîbî |  |
+| K433 | vindetene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | vindetîbî / nêvindetîbî |  |
+| K434 | wegirewtene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | wegirewtîbî / wenêgirewtîbî |  |
+| K435 | weniştene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | weniştîbî / wenêniştîbî |  |
+| K436 | wutene plp.3sgm | Karî table (allomorph), D29; D187: moved from exceptions.tsv | wutîbî / nêwutîbî |  |
 | K437 | abîyayene plp.3sgm | Karî table (former exception, D190): the general rule (glide y) is standard | abîbî / anêbîbî |  |
 | K438 | cigirîyayene plp.3sgm | Karî table (former exception, D190): the general rule (glide y) is standard | cigîrîyaybî / cinêgîrîyaybî |  |
 | K439 | çîrbîyene plp.3sgm | Karî table (former exception, D190): the general rule (glide y) is standard | çîrbîyîbî / çîrnêbîyîbî |  |

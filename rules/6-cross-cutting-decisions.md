@@ -11,8 +11,8 @@
 | K462 | -îye feminine derivative (D189) | An -îye derivative is feminine; its oblique equals the direct form (no ending); e drops before a vowel-initial ending. | hetkarîye → hetkarîya |  |
 | K463 | person distinction in plural (D193, D195) | In plural cells of the general present, subjunctive, future (D193) and intransitive past/perfect/plp/nfp (D195), ma (Person=1: -îme/-ê/-î), şima (Person=2: -ê/-î) and ê (Person=3: -ê/-î) are tagged separately. | kenê (1/2/3), kenîme (1); ameyê (1/2/3), ameyîme (1) |  |
 | K464 | mood particle tag (D195) | The particles eke / wa / ganî are now tagged Zza_Particle=Eke/Wa/Gani instead of Mood=; Mood has a single value (Ind, Sub, Imp). | eke keno (+Zza_Particle=Eke); wa bikero (+Zza_Particle=Wa) |  |
-| K465 | missing GXV headwords (D195) | Only missing headwords with a dictionary code were added: 505 nouns (n/m/zh) + 48 homonyms (nouns_esses.tsv). 679 headwords without a code, 16 verbs and multiword/hyphenated headwords were not added; 96 compound verbs. | nouns_hunspell.tsv (+505), nouns_esses.tsv (+48) |  |
-| K466 | vowel-final dictionary adjectives (D196) | 535 adjectives written with the -e pattern in the GXV dictionary whose headword ends in a vowel (sifat_unlu_d196.tsv) are connected through adj_paradigm_unlu.tsv (feminine -ye, plural -yî, oblique plural -yan). | adî → adîye / adîyî / adîyan; abaza → abazaye / abazayî / abazayan |  |
+| K465 | missing GXV headwords (D195) | Only missing headwords with a dictionary code were added: 505 nouns (n/m/zh) + 48 homonyms (nouns_homonyms.tsv). 679 headwords without a code, 16 verbs and multiword/hyphenated headwords were not added; 96 compound verbs. | nouns_hunspell.tsv (+505), nouns_homonyms.tsv (+48) |  |
+| K466 | vowel-final dictionary adjectives (D196) | 535 adjectives written with the -e pattern in the GXV dictionary whose headword ends in a vowel (adjectives_vowel_d196.tsv) are connected through adj_paradigm_vowel.tsv (feminine -ye, plural -yî, oblique plural -yan). | adî → adîye / adîyî / adîyan; abaza → abazaye / abazayî / abazayan |  |
 
 ## D197–D215
 

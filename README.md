@@ -1,4 +1,4 @@
-# ZzaMorph: a rule-based morphological analyzer and generator for Zazaki
+# ZzaMorph: a finite-state morphological analyzer and generator for Zazaki
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639025.svg)](https://doi.org/10.5281/zenodo.25639025)
 
@@ -19,15 +19,15 @@ Our aim is an analyzer that (a) produces and recognizes standard forms, (b) reco
 
 ## 2. From the Hunspell thesis to ZzaMorph
 
-The first stage of this work was a Hunspell analyzer and spelling checker based on a corpus of the journal *Vate* (Yıldızhan, 2025). Its affix file holds 1,306 rules and its dictionary 73,893 entries (version 0.3). The first inflection tables of ZzaMorph come from that thesis.
+The first stage of this work was a Hunspell analyzer and spelling checker based on a corpus of the journal *Vate* (Yıldızhan, 2025), whose Zazaki (`zza`) Hunspell resources are also available in [KurdishHunspell](https://github.com/sinaahmadi/KurdishHunspell) (Ahmadi, 2021). Its affix file holds 1,306 rules and its dictionary 73,893 entries (version 0.3). The first inflection tables of ZzaMorph come from that thesis.
 
-For ZzaMorph we moved from affix stripping to finite-state transducers. We did not carry over the affix file. We used the dictionary as a source of lexical entries: verbs with a complete stem set and transitivity, and nouns and adjectives of the paradigm classes we had verified. We compared the output of the two systems and recorded the differences. We then built the verb lexicon around a table of verb stems that we compiled ourselves, and extended the grammar class by class against published descriptions. Every decision is dated and numbered in `docs/`.
+For ZzaMorph we moved from affix stripping to finite-state transducers. We did not carry over the affix file. We used the dictionary as a source of lexical entries: verbs with a complete stem set and transitivity, and nouns and adjectives of the paradigm classes we had verified. We compared the output of the two systems and recorded the differences. We then built the verb lexicon around a table of verb stems that we compiled ourselves, and extended the grammar class by class against published descriptions. Every rule and decision is numbered in `rules/`.
 
 ## 3. Related work
 
 Descriptive grammars of Zazaki include Paul (1998), Selcan (1998), Todd (2002) and Malmîsanij (2015). The position of Zazaki among Iranian languages is discussed in the literature, and not every author groups it in the same way (see Paul, 1998; Windfuhr, 2009; Yıldızhan, 2025).
 
-Computational resources include a corpus for the Zaza–Gorani family (Ahmadi, 2020), the PARME parallel corpora (Ahmadi et al., 2025) and the UD_Zazaki-ZSD treebank (Universal Dependencies, n.d.). Our presentation and evaluation plan follow CKMorph, a finite-state analyzer for Central Kurdish (Naserzade et al., 2023). The finite-state method follows Beesley and Karttunen (2003).
+Computational resources include a corpus for the Zaza–Gorani family (Ahmadi, 2020), the [KurdishHunspell](https://github.com/sinaahmadi/KurdishHunspell) morphological analyzer and spell checker for Sorani, Kurmanji and Zazaki (Ahmadi, 2021), the PARME parallel corpora (Ahmadi et al., 2025) and the UD_Zazaki-ZSD treebank (Universal Dependencies, n.d.). Our presentation and evaluation plan follow CKMorph, a finite-state analyzer for Central Kurdish (Naserzade et al., 2023). The finite-state method follows Beesley and Karttunen (2003).
 
 ## 4. Lexicon
 
@@ -123,7 +123,7 @@ This work received no funding.
 
 ## Citation
 
-Yildizhan, V. (2026). *ZzaMorph: a rule-based morphological analyzer and generator for Zazaki* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25639025
+Yildizhan, V. (2026). *ZzaMorph: a finite-state morphological analyzer and generator for Zazaki* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25639025
 
 Structured citation metadata is in [`CITATION.cff`](CITATION.cff) (v1.0.0 DOI: [`10.5281/zenodo.25639026`](https://doi.org/10.5281/zenodo.25639026)).
 
@@ -136,6 +136,8 @@ Data and text: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). 
 Adak, A., Aydın, T., Acar, H., Ergün, Z., Tayfun, M., & Bingöl, İ. (n.d.). *Kurdî 8: Zazakî* [Unpublished textbook].
 
 Ahmadi, S. (2020). Building a corpus for the Zaza–Gorani language family. In *Proceedings of the 7th Workshop on NLP for Similar Languages, Varieties and Dialects* (pp. 70–78).
+
+Ahmadi, S. (2021). *Hunspell for Sorani Kurdish spell checking and morphological analysis*. arXiv:2109.06374. https://github.com/sinaahmadi/KurdishHunspell
 
 Ahmadi, S., Sennrich, R., Karami, E., Marani, A., Fekrazad, P., Akbarzadeh Baghban, G., Hadi, H., Heidari, S., Dogan, M., Asadi, P., Bashir, D., Ghodrati, M. A., Amini, K., Ashourinezhad, Z., Baladi, M., Ezzati, F., Ghasemifar, A., Hosseinpour, D., Abbaszadeh, B., . . . Zamani Roodsari, S. (2025). PARME: Parallel corpora for low-resourced Middle Eastern languages. In *Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)* (pp. 30032–30053). https://doi.org/10.18653/v1/2025.acl-long.1451
 

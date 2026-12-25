@@ -260,10 +260,10 @@
 | K490 | dosbjprf.tr.obj2sgm | dosbjprf; prefix do; stem infinitive stem (inf); ending -bî. negative: nê- + form. |  | kerdene: kerdbî (+Source=Unattested)dayene: dabî (+Source=Unattested) |
 | K491 | dosbjprf.tr.obj2sgf | dosbjprf; prefix do; stem infinitive stem (inf); ending -ba. negative: nê- + form. |  | kerdene: kerdba (+Source=Unattested)dayene: daba (+Source=Unattested) |
 | K492 | dosbjplp | dosbjplp; prefix do; stem infinitive stem (inf); ending -bîyayêne. negative: nê- + form. |  | kerdene: kerdbîyayêne (+Source=Unattested)kewtene: kewtbîyayêne (+Source=Unattested)dayene: dabîyayêne (+Source=Unattested)ameyene: amebîyayêne (+Source=Unattested) |
-| K220 | imp.2sg (exception) | istisna.tsv (D144, D145): standard imperative that departs from the rule | ewnîyayene: biewnîye / mewnîye | ewnîyayene: biewnî (+Variant=Yes+Source=MEB)ewnîyayene: biewnî (+Variant=Yes)ewnîyayene: bewnî (+Variant=Yes+Dialect=Yes+Dialect=CermikSiverek) |
-| K221 | imp.2pl (exception) | istisna.tsv (D144, D145): standard imperative that departs from the rule | ewnîyayene: biewnîyê / mewnîyê | ewnîyayene: biewnîn (+Variant=Yes+Source=MEB)ewnîyayene: biewnîyîn (+Variant=Yes+Source=MEB) |
-| K222 | imp.2sg (exception) | istisna.tsv (D144, D145): standard imperative that departs from the rule | nîyadayene: nîyade / nîyamede | nîyadayene: nîyabide (+Variant=Yes)nîyadayene: nadi (+Variant=Yes+Dialect=Yes+Dialect=Sankus) |
-| K223 | imp.2pl (exception) | istisna.tsv (D144, D145): standard imperative that departs from the rule | nîyadayene: nîyadê / nîyamedê | nîyadayene: nîyadîn (+Variant=Yes+Source=MEB)nîyadayene: nîyabidê (+Variant=Yes) |
+| K220 | imp.2sg (exception) | exceptions.tsv (D144, D145): standard imperative that departs from the rule | ewnîyayene: biewnîye / mewnîye | ewnîyayene: biewnî (+Variant=Yes+Source=MEB)ewnîyayene: biewnî (+Variant=Yes)ewnîyayene: bewnî (+Variant=Yes+Dialect=Yes+Dialect=CermikSiverek) |
+| K221 | imp.2pl (exception) | exceptions.tsv (D144, D145): standard imperative that departs from the rule | ewnîyayene: biewnîyê / mewnîyê | ewnîyayene: biewnîn (+Variant=Yes+Source=MEB)ewnîyayene: biewnîyîn (+Variant=Yes+Source=MEB) |
+| K222 | imp.2sg (exception) | exceptions.tsv (D144, D145): standard imperative that departs from the rule | nîyadayene: nîyade / nîyamede | nîyadayene: nîyabide (+Variant=Yes)nîyadayene: nadi (+Variant=Yes+Dialect=Yes+Dialect=Sankus) |
+| K223 | imp.2pl (exception) | exceptions.tsv (D144, D145): standard imperative that departs from the rule | nîyadayene: nîyadê / nîyamedê | nîyadayene: nîyadîn (+Variant=Yes+Source=MEB)nîyadayene: nîyabidê (+Variant=Yes) |
 | K224 | sbjv.pst | bi- + past stem (s3) + -êne | bikerdêne, bidayêne |  |
 | K225 | cond.pst | do + sbjv.pst | do bikerdêne |  |
 | K226 | opt.pst | wa + sbjv.pst | wa bikerdêne |  |
