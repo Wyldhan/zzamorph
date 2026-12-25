@@ -137,6 +137,10 @@ The author is a member of the Vate Working Group, whose dictionary draft and ort
 
 This work received no funding.
 
+## Acknowledgements
+
+The author thanks Onur Şenoğlu and Deniz Gündüz for the verb conjugation table.
+
 ## Citation
 
 Yildizhan, V. (2026). *ZzaMorph: a finite-state morphological analyzer and generator for Zazaki* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25639025
