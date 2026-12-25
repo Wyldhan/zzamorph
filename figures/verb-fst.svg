@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" role="img" aria-label="ZzaMorph Verb Morphotactics FST">
+  <style>
+    .sf { font-family: "Times New Roman", Georgia, "Liberation Serif", serif; }
+    .tx { font-family: Arial, Helvetica, "Liberation Sans", sans-serif; }
+    .mn { font-family: "Courier New", Consolas, "Liberation Mono", monospace; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#111111" />
+    </marker>
+  </defs>
+
+  <!-- Pure white academic paper background -->
+  <rect x="0" y="0" width="1100" height="470" fill="#ffffff" />
+
+  <!-- Subtle header label -->
+  <text x="20" y="26" class="tx" font-size="13" font-weight="700" fill="#111111">Verb morphotactics finite-state transducer</text>
+  <text x="1080" y="26" text-anchor="end" class="mn" font-size="12" fill="#555555">zza_verbs (all / _std)</text>
+
+  <!-- Initial arrow -->
+  <line x1="16" y1="234" x2="47" y2="234" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+
+  <!-- q0 -> q1 -->
+  <line x1="96" y1="234" x2="195" y2="234" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="145" y="206" text-anchor="middle" class="tx" font-size="12" fill="#111111">Mood particle</text>
+  <text x="145" y="222" text-anchor="middle" class="mn" font-size="12" fill="#555555"><tspan class="sf" font-style="italic">ε</tspan> | eke | wa | ganî</text>
+
+  <!-- q1 self-loop (internal negation) -->
+  <path d="M 207 214 C 186 154, 254 154, 233 214" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#arr)" />
+  <text x="220" y="138" text-anchor="middle" class="tx" font-size="12" fill="#111111">Internal neg.</text>
+  <text x="220" y="154" text-anchor="middle" class="mn" font-size="12" fill="#555555">de+nê-, ra+nê-</text>
+
+  <!-- q1 -> q2 -->
+  <line x1="244" y1="234" x2="355" y2="234" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="299" y="190" text-anchor="middle" class="tx" font-size="12" fill="#111111">Prefix / Preverb</text>
+  <text x="299" y="206" text-anchor="middle" class="mn" font-size="12" fill="#555555"><tspan class="sf" font-style="italic">ε</tspan>|do|bi-|nê-|me-</text>
+  <text x="299" y="222" text-anchor="middle" class="mn" font-size="12" fill="#555555">ra-/de-/we-/a-/pê-</text>
+
+  <!-- q2 -> q3a (s1) -->
+  <path d="M 398 214 C 426 138, 466 80, 523 80" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="438" y="96" text-anchor="middle" class="tx" font-size="12" font-weight="700" fill="#111111">s1 (present)</text>
+  <text x="438" y="112" text-anchor="middle" class="mn" font-size="12" fill="#555555">ke-, kew-, da-</text>
+
+  <!-- q2 -> q3b (s2) -->
+  <path d="M 403 224 L 523 176" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="462" y="176" text-anchor="middle" class="tx" font-size="12" font-weight="700" fill="#111111">s2 (sbj / imp)</text>
+  <text x="462" y="192" text-anchor="middle" class="mn" font-size="12" fill="#555555">ker-, şêr-, bî-</text>
+
+  <!-- q2 -> q3c (s3) -->
+  <path d="M 403 244 L 523 292" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="462" y="294" text-anchor="middle" class="tx" font-size="12" font-weight="700" fill="#111111">s3 (past)</text>
+  <text x="462" y="310" text-anchor="middle" class="mn" font-size="12" fill="#555555">kerd-, şî-, kewt-</text>
+
+  <!-- q2 -> q3d (non-finite) -->
+  <path d="M 398 254 C 426 336, 466 402, 523 402" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="436" y="382" text-anchor="middle" class="tx" font-size="12" font-weight="700" fill="#111111">non-finite</text>
+  <text x="436" y="398" text-anchor="middle" class="mn" font-size="12" fill="#555555">kerd-, verada-</text>
+
+  <!-- q3a -> q4a -->
+  <line x1="572" y1="80" x2="753" y2="80" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="662" y="54" text-anchor="middle" class="tx" font-size="12" fill="#111111">Present / Imperfect</text>
+  <text x="662" y="70" text-anchor="middle" class="mn" font-size="12" fill="#555555">-ena,-enî,-eno,-enê,-îme,-êne</text>
+
+  <!-- q3b -> q4b -->
+  <line x1="572" y1="170" x2="753" y2="170" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="662" y="144" text-anchor="middle" class="tx" font-size="12" fill="#111111">Subjunctive / Future / Imp.</text>
+  <text x="662" y="160" text-anchor="middle" class="mn" font-size="12" fill="#555555">-a/-î,-o,-ê/-îme | Imp: -e/-ê</text>
+
+  <!-- q3c -> q4c SPLIT ERGATIVE -->
+  <!-- Intransitive -->
+  <path d="M 570 285 C 618 258, 706 258, 754 285" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="662" y="242" text-anchor="middle" class="tx" font-size="12" fill="#111111">Intransitive (subject agr.)</text>
+  <text x="662" y="258" text-anchor="middle" class="mn" font-size="12" fill="#555555">-a, -î, -∅, -e, -ê</text>
+
+  <!-- Transitive (ergative) -->
+  <path d="M 570 309 C 618 336, 706 336, 754 309" fill="none" stroke="#111111" stroke-width="1.7" marker-end="url(#arr)" />
+  <text x="662" y="344" text-anchor="middle" class="tx" font-size="12" font-weight="700" fill="#111111">Transitive, ergative (object agr.)</text>
+  <text x="662" y="360" text-anchor="middle" class="mn" font-size="12" fill="#555555">Pst: -∅, -e, -î | Prf: -o, -a, -ê</text>
+
+  <!-- q3d -> q4d -->
+  <line x1="572" y1="402" x2="753" y2="402" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="662" y="388" text-anchor="middle" class="tx" font-size="12" fill="#111111">Participle / Infinitive / Vnoun</text>
+  <text x="662" y="420" text-anchor="middle" class="mn" font-size="12" fill="#555555">-ox / -oxe | -ene | -iş / -yîş</text>
+
+  <!-- q4* -> q5 -->
+  <path d="M 799 95 C 836 124, 862 178, 882 214" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#arr)" />
+  <line x1="802" y1="181" x2="876" y2="222" stroke="#111111" stroke-width="1.3" marker-end="url(#arr)" />
+  <line x1="802" y1="286" x2="876" y2="246" stroke="#111111" stroke-width="1.3" marker-end="url(#arr)" />
+  <path d="M 799 387 C 836 356, 862 294, 882 254" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#arr)" />
+
+  <!-- q5 -> qF -->
+  <line x1="922" y1="234" x2="1011" y2="234" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="966" y="206" text-anchor="middle" class="tx" font-size="12" fill="#111111">Std: <tspan class="sf" font-style="italic">ε</tspan></text>
+  <text x="966" y="222" text-anchor="middle" class="mn" font-size="12" fill="#555555">Full: +Variant</text>
+  <text x="966" y="256" text-anchor="middle" class="mn" font-size="12" fill="#555555">+Dialect</text>
+  <text x="966" y="272" text-anchor="middle" class="mn" font-size="12" fill="#555555">+Source</text>
+
+  <!-- Bottom hairline note -->
+  <text x="550" y="454" text-anchor="middle" class="tx" font-size="12" fill="#555555">
+    Standard vowel-final present stems drop initial <tspan class="mn">e</tspan> of the ending with no glide insertion (<tspan class="mn">dana, şina, gêna</tspan>).
+  </text>
+
+  <!-- STATES -->
+  <circle cx="72" cy="234" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="72" y="239" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="normal" font-size="11" dy="4">0</tspan></text>
+
+  <circle cx="220" cy="234" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="220" y="239" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="normal" font-size="11" dy="4">1</tspan></text>
+
+  <circle cx="380" cy="234" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="380" y="239" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="normal" font-size="11" dy="4">2</tspan></text>
+
+  <circle cx="548" cy="80" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="548" y="85" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="normal" font-size="11" dy="4">3a</tspan></text>
+
+  <circle cx="548" cy="170" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="548" y="175" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="normal" font-size="11" dy="4">3b</tspan></text>
+
+  <circle cx="548" cy="297" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="548" y="302" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="normal" font-size="11" dy="4">3c</tspan></text>
+
+  <circle cx="548" cy="402" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="548" y="407" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="normal" font-size="11" dy="4">3d</tspan></text>
+
+  <circle cx="778" cy="80" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="778" y="85" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="normal" font-size="11" dy="4">4a</tspan></text>
+
+  <circle cx="778" cy="170" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="778" y="175" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="normal" font-size="11" dy="4">4b</tspan></text>
+
+  <circle cx="778" cy="297" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="778" y="302" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="normal" font-size="11" dy="4">4c</tspan></text>
+
+  <circle cx="778" cy="402" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="778" y="407" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="normal" font-size="11" dy="4">4d</tspan></text>
+
+  <circle cx="898" cy="234" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="898" y="239" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="normal" font-size="11" dy="4">5</tspan></text>
+
+  <!-- Accepting state qF -->
+  <circle cx="1040" cy="234" r="27" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <circle cx="1040" cy="234" r="22" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="1040" y="239" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">q<tspan font-style="italic" font-size="11" dy="4">F</tspan></text>
+</svg>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="432" viewBox="0 0 980 432" role="img" aria-label="ZzaMorph Bidirectional Dual-Layer HFST Architecture">
+  <style>
+    .tx { font-family: Arial, Helvetica, "Liberation Sans", sans-serif; }
+    .mn { font-family: "Courier New", Consolas, "Liberation Mono", monospace; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#111111" />
+    </marker>
+    <marker id="arr-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#555555" />
+    </marker>
+  </defs>
+
+  <!-- Pure white academic paper background -->
+  <rect x="0" y="0" width="980" height="432" fill="#ffffff" />
+
+  <!-- Top bidirectional legend -->
+  <line x1="250" y1="24" x2="430" y2="24" stroke="#111111" stroke-width="1.3" marker-end="url(#arr)" />
+  <text x="340" y="17" text-anchor="middle" class="tx" font-size="12" fill="#111111">Analysis (<tspan class="mn">hfst-invert</tspan>)</text>
+
+  <line x1="730" y1="24" x2="550" y2="24" stroke="#111111" stroke-width="1.3" marker-end="url(#arr)" />
+  <text x="640" y="17" text-anchor="middle" class="tx" font-size="12" fill="#111111">Generation (<tspan class="mn">hfst-lexc</tspan>)</text>
+
+  <!-- Center dashed container -->
+  <rect x="282" y="42" width="416" height="278" rx="6" fill="#f7f7f7" stroke="#555555" stroke-width="1.2" stroke-dasharray="5 4" />
+  <text x="490" y="64" text-anchor="middle" class="tx" font-size="12" font-weight="700" fill="#111111">HFST Transducer Networks (Full / Standard _std)</text>
+
+  <!-- 5 network rows -->
+  <rect x="302" y="78" width="376" height="38" rx="3" fill="#ffffff" stroke="#111111" stroke-width="1.2" />
+  <text x="316" y="102" class="mn" font-size="12" font-weight="700" fill="#111111">zza_verbs</text>
+  <text x="444" y="102" class="tx" font-size="12" fill="#555555">verbs</text>
+  <text x="664" y="102" text-anchor="end" class="mn" font-size="12" fill="#111111">1,990 / 1,184 std</text>
+
+  <rect x="302" y="124" width="376" height="38" rx="3" fill="#ffffff" stroke="#111111" stroke-width="1.2" />
+  <text x="316" y="148" class="mn" font-size="12" font-weight="700" fill="#111111">zza_nouns</text>
+  <text x="444" y="148" class="tx" font-size="12" fill="#555555">nouns</text>
+  <text x="664" y="148" text-anchor="end" class="mn" font-size="12" fill="#111111">21,431 / 19,887 std</text>
+
+  <rect x="302" y="170" width="376" height="38" rx="3" fill="#ffffff" stroke="#111111" stroke-width="1.2" />
+  <text x="316" y="194" class="mn" font-size="12" font-weight="700" fill="#111111">zza_adj</text>
+  <text x="444" y="194" class="tx" font-size="12" fill="#555555">adjectives</text>
+  <text x="664" y="194" text-anchor="end" class="mn" font-size="12" fill="#111111">4,692 / 4,600 std</text>
+
+  <rect x="302" y="216" width="376" height="38" rx="3" fill="#ffffff" stroke="#111111" stroke-width="1.2" />
+  <text x="316" y="240" class="mn" font-size="12" font-weight="700" fill="#111111">zza_closed</text>
+  <text x="444" y="240" class="tx" font-size="12" fill="#555555">closed classes</text>
+  <text x="664" y="240" text-anchor="end" class="mn" font-size="12" fill="#111111">5,906 / 5,073 std</text>
+
+  <rect x="302" y="262" width="376" height="38" rx="3" fill="#ffffff" stroke="#111111" stroke-width="1.2" />
+  <text x="316" y="286" class="mn" font-size="12" font-weight="700" fill="#111111">zza_turetme</text>
+  <text x="444" y="286" class="tx" font-size="12" fill="#555555">derivation</text>
+  <text x="664" y="286" text-anchor="end" class="mn" font-size="12" fill="#111111">1,515 lemmas</text>
+
+  <!-- Left box: Surface form -->
+  <rect x="24" y="136" width="184" height="96" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="116" y="164" text-anchor="middle" class="tx" font-size="13" font-weight="700" fill="#111111">Surface form</text>
+  <text x="116" y="188" text-anchor="middle" class="mn" font-size="12" fill="#555555">kenîme, lajêk,</text>
+  <text x="116" y="206" text-anchor="middle" class="mn" font-size="12" fill="#555555">do bikerîme, ...</text>
+
+  <!-- Right box: Lexical analysis -->
+  <rect x="772" y="136" width="184" height="96" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="864" y="164" text-anchor="middle" class="tx" font-size="13" font-weight="700" fill="#111111">Lemma + UD tags</text>
+  <text x="864" y="188" text-anchor="middle" class="mn" font-size="12" fill="#555555">kerdene+V+...</text>
+  <text x="864" y="206" text-anchor="middle" class="mn" font-size="12" fill="#555555">+Variant / +Dialect</text>
+
+  <!-- Bidirectional arrows Left <-> Center -->
+  <line x1="208" y1="170" x2="280" y2="170" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <line x1="280" y1="198" x2="208" y2="198" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+
+  <!-- Bidirectional arrows Center <-> Right -->
+  <line x1="698" y1="170" x2="770" y2="170" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <line x1="770" y1="198" x2="698" y2="198" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+
+  <!-- Fallback Demir box -->
+  <rect x="302" y="352" width="376" height="58" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.2" stroke-dasharray="4 3" />
+  <text x="490" y="376" text-anchor="middle" class="mn" font-size="12" font-weight="700" fill="#111111">zza_demir (fallback network)</text>
+  <text x="490" y="395" text-anchor="middle" class="tx" font-size="12" fill="#555555">Queried only when main networks return no analysis (Demîr, 2011)</text>
+
+  <line x1="490" y1="320" x2="490" y2="350" stroke="#555555" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr-m)" />
+  <text x="502" y="339" class="tx" font-size="12" fill="#555555">if output = ∅</text>
+
+  <!-- Build pipeline box -->
+  <rect x="24" y="352" width="212" height="58" rx="4" fill="#ffffff" stroke="#555555" stroke-width="1.2" />
+  <text x="130" y="376" text-anchor="middle" class="tx" font-size="12" font-weight="700" fill="#111111">Build pipeline</text>
+  <text x="130" y="395" text-anchor="middle" class="mn" font-size="12" fill="#555555">TSV → Python → lexc → HFST</text>
+
+  <path d="M 236 381 L 260 381 L 260 280 L 280 280" fill="none" stroke="#555555" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arr-m)" />
+
+  <!-- normalize.py box -->
+  <rect x="744" y="352" width="212" height="58" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.2" />
+  <text x="850" y="376" text-anchor="middle" class="mn" font-size="12" font-weight="700" fill="#111111">normalize.py</text>
+  <text x="850" y="395" text-anchor="middle" class="tx" font-size="12" fill="#555555">Strips +Dial/+Var → _std form</text>
+
+  <line x1="864" y1="232" x2="864" y2="350" stroke="#111111" stroke-width="1.3" marker-end="url(#arr)" />
+  <text x="854" y="294" text-anchor="end" class="tx" font-size="12" fill="#555555">variant → standard</text>
+</svg>

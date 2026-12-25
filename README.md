@@ -49,11 +49,19 @@ Rules are organized by level: phonology and orthography, inflection, derivation,
 
 **Nouns and adjectives.** We model gender, number, case, definiteness and ezafe by paradigm class. Adjectives agree with the noun they modify.
 
+![Figure 1: Finite-state morphotactics of Zazaki nominals and adjectives](figures/nominal-fst.svg)
+
+*Figure 1. Finite-state morphotactics of Zazaki nominals: (a) noun inflection with optional two-layer derivation (`zza_nouns` / `zza_turetme`), and (b) consonant-final vs. vowel-final adjective agreement (`zza_adj`).*
+
 **Verbs.** Each verb has a present stem, a subjunctive/imperative stem and a past stem, together with transitivity. In the first person singular of the subjunctive and future, the standard ending is *-a* (*bikera*, *do bikera*). In cells whose subject ends in *-ê*, the first person plural in *-îme* is also standard (*kenîme*). In past transitive clauses the verb agrees with the object.
 
 **Copula.** We write the copula as a separate word in all cases. We treat attached spellings as spelling errors and the engine does not accept them.
 
 **Preverbs and compound verbs.** Preverbal elements and light-verb compounds are modelled as separate layers.
+
+![Figure 2: Verb morphotactics finite-state transducer](figures/verb-fst.svg)
+
+*Figure 2. Verb morphotactics transducer (`zza_verbs`) showing mood particles, internal negation, three-stem branching (s1, s2, s3), split-ergative past-tense agreement, non-finite forms, and optional variant/dialect/source tags in the full layer.*
 
 **Derivation.** Derived words carry a derivation feature. We apply one-lemma analysis where a form is lexicalized. The active participle is formed with *-ox*; *-oxe* is its feminine.
 
@@ -76,6 +84,10 @@ Grammar and lexicon are kept in tab-separated tables. Python scripts turn them i
 To build the lexicon files and run the tests, use `sh build.sh`. Compressed copies of the `lexc` files are in `lexc/`, with usage notes in `lexc/USAGE.txt`.
 
 A limited version of our local web interface is in `site/`. The full service is at [nlp.vacorpus.com](https://nlp.vacorpus.com).
+
+![Figure 3: Bidirectional dual-layer HFST architecture of ZzaMorph](figures/architecture-fst.svg)
+
+*Figure 3. Bidirectional dual-layer HFST architecture of ZzaMorph, showing the five core networks (full and standard `_std` layers), the `zza_demir` fallback network, the TSV-to-HFST build pipeline, and variant-to-standard normalization (`normalize.py`).*
 
 ## 9. Coverage and testing
 

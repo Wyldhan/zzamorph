@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="472" viewBox="0 0 1000 472" role="img" aria-label="ZzaMorph Nominal, Derivation, and Adjective Agreement FST">
+  <style>
+    .sf { font-family: "Times New Roman", Georgia, "Liberation Serif", serif; }
+    .tx { font-family: Arial, Helvetica, "Liberation Sans", sans-serif; }
+    .mn { font-family: "Courier New", Consolas, "Liberation Mono", monospace; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#111111" />
+    </marker>
+    <marker id="arr-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#555555" />
+    </marker>
+  </defs>
+
+  <!-- Pure white academic paper background -->
+  <rect x="0" y="0" width="1000" height="472" fill="#ffffff" />
+
+  <!-- PANEL (a): NOUN & TWO-LAYER DERIVATION -->
+  <text x="20" y="28" class="tx" font-size="13" font-weight="700" fill="#111111">(a) Noun and two-layer derivation morphotactics</text>
+  <text x="980" y="28" text-anchor="end" class="mn" font-size="12" fill="#555555">zza_nouns / zza_turetme</text>
+
+  <!-- Initial arrow -->
+  <line x1="20" y1="154" x2="53" y2="154" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+
+  <!-- n0 -> n1 -->
+  <line x1="102" y1="154" x2="225" y2="154" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="163" y="130" text-anchor="middle" class="tx" font-size="12" fill="#111111">Stem + Gender</text>
+  <text x="163" y="146" text-anchor="middle" class="mn" font-size="12" fill="#555555">Masc | Fem (-e)</text>
+
+  <!-- n1 -> n2 (underived epsilon) -->
+  <line x1="274" y1="154" x2="511" y2="154" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="392" y="174" text-anchor="middle" class="tx" font-size="12" fill="#555555"><tspan class="sf" font-style="italic">ε</tspan> (underived stem)</text>
+
+  <!-- n1 -> d1 -> n2 (2-layer derivation D190) -->
+  <path d="M 264 133 C 282 90, 314 78, 368 78" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="278" y="54" text-anchor="middle" class="tx" font-size="12" fill="#111111">Derivation L1</text>
+  <text x="278" y="70" text-anchor="middle" class="mn" font-size="12" fill="#555555">-ij, -dar, -kar, -yîş</text>
+
+  <path d="M 416 78 C 470 78, 502 90, 520 133" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="506" y="54" text-anchor="middle" class="tx" font-size="12" fill="#111111">Derivation L2</text>
+  <text x="506" y="70" text-anchor="middle" class="mn" font-size="12" fill="#555555">-î | -îye | <tspan class="sf" font-style="italic">ε</tspan></text>
+
+  <!-- n2 -> n3 -->
+  <line x1="560" y1="154" x2="707" y2="154" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="633" y="114" text-anchor="middle" class="tx" font-size="12" fill="#111111">Def. &amp; Number</text>
+  <text x="633" y="130" text-anchor="middle" class="mn" font-size="12" fill="#555555">Def.Sg: <tspan class="sf" font-style="italic">ε</tspan></text>
+  <text x="633" y="145" text-anchor="middle" class="mn" font-size="12" fill="#555555">Ind.Sg: -êk / -êke</text>
+  <text x="633" y="174" text-anchor="middle" class="mn" font-size="12" fill="#555555">Pl: -î / -an</text>
+
+  <!-- n3 -> nF -->
+  <line x1="756" y1="154" x2="893" y2="154" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="824" y="114" text-anchor="middle" class="tx" font-size="12" fill="#111111">Case / Ezafe / Voc</text>
+  <text x="824" y="130" text-anchor="middle" class="mn" font-size="12" fill="#555555">Dir: -∅ / -î</text>
+  <text x="824" y="145" text-anchor="middle" class="mn" font-size="12" fill="#555555">Obl: -î / -ê / -an</text>
+  <text x="824" y="174" text-anchor="middle" class="mn" font-size="12" fill="#555555">Ez: -o/-a/-ê/-anê</text>
+  <text x="824" y="191" text-anchor="middle" class="mn" font-size="12" fill="#555555">Voc: -o / -ê / -êno</text>
+
+  <!-- Note -->
+  <text x="500" y="228" text-anchor="middle" class="tx" font-size="12" fill="#555555">
+    Morphophonology: feminine <tspan class="mn">-e</tspan> drops before vowel-initial suffixes (<tspan class="mn">kêneke → kêneka</tspan>); in <tspan class="mn">-îye</tspan> stems/loans, <tspan class="mn">y</tspan> is retained (<tspan class="mn">sewîye → sewîyeya</tspan>).
+  </text>
+
+  <!-- States panel (a) -->
+  <circle cx="78" cy="154" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="78" y="159" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">n<tspan font-style="normal" font-size="11" dy="4">0</tspan></text>
+
+  <circle cx="250" cy="154" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="250" y="159" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">n<tspan font-style="normal" font-size="11" dy="4">1</tspan></text>
+
+  <circle cx="392" cy="78" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="392" y="83" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">d<tspan font-style="normal" font-size="11" dy="4">1</tspan></text>
+
+  <circle cx="536" cy="154" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="536" y="159" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">n<tspan font-style="normal" font-size="11" dy="4">2</tspan></text>
+
+  <circle cx="732" cy="154" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="732" y="159" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">n<tspan font-style="normal" font-size="11" dy="4">3</tspan></text>
+
+  <circle cx="922" cy="154" r="27" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <circle cx="922" cy="154" r="22" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="922" y="159" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">n<tspan font-style="italic" font-size="11" dy="4">F</tspan></text>
+
+  <!-- Subtle panel divider -->
+  <line x1="20" y1="256" x2="980" y2="256" stroke="#d4d4d4" stroke-width="1" />
+
+  <!-- PANEL (b): ADJECTIVE AGREEMENT -->
+  <text x="20" y="286" class="tx" font-size="13" font-weight="700" fill="#111111">(b) Adjective agreement morphotactics</text>
+  <text x="980" y="286" text-anchor="end" class="mn" font-size="12" fill="#555555">zza_adj</text>
+
+  <!-- Initial arrow -->
+  <line x1="20" y1="376" x2="53" y2="376" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+
+  <!-- a0 -> a1 (C-final) -->
+  <path d="M 98 364 C 138 332, 185 326, 265 326" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="176" y="308" text-anchor="middle" class="tx" font-size="12" fill="#111111">Consonant-final stem</text>
+  <text x="176" y="324" text-anchor="middle" class="mn" font-size="12" fill="#555555">derg, rind, sûr</text>
+
+  <!-- a0 -> a2 (V-final) -->
+  <path d="M 98 388 C 138 420, 185 426, 265 426" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="176" y="422" text-anchor="middle" class="tx" font-size="12" fill="#111111">Vowel-final stem</text>
+  <text x="176" y="446" text-anchor="middle" class="mn" font-size="12" fill="#555555">adî, abaza (535 adj.)</text>
+
+  <!-- a1 -> aF -->
+  <path d="M 314 326 L 894 366" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="606" y="318" text-anchor="middle" class="mn" font-size="12" fill="#111111">Dir: M -∅ | F -e | Pl -î     Obl: M -î | F -e | Pl -an</text>
+  <text x="606" y="336" text-anchor="middle" class="tx" font-size="12" font-style="italic" fill="#555555">lajeko derg · kêneka derge · lajekanê dergan</text>
+
+  <!-- a2 -> aF -->
+  <path d="M 314 426 L 894 386" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)" />
+  <text x="606" y="426" text-anchor="middle" class="mn" font-size="12" fill="#111111">Dir: M -∅ | F -ye | Pl -yî     Obl: M -∅ | F -ye | Pl -yan</text>
+  <text x="606" y="444" text-anchor="middle" class="tx" font-size="12" font-style="italic" fill="#555555">glide y insertion: adî → adîye / adîyî / adîyan</text>
+
+  <!-- States panel (b) -->
+  <circle cx="78" cy="376" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="78" y="381" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">a<tspan font-style="normal" font-size="11" dy="4">0</tspan></text>
+
+  <circle cx="290" cy="326" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="290" y="331" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">a<tspan font-style="normal" font-size="11" dy="4">1</tspan></text>
+
+  <circle cx="290" cy="426" r="23" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="290" y="431" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">a<tspan font-style="normal" font-size="11" dy="4">2</tspan></text>
+
+  <circle cx="922" cy="376" r="27" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <circle cx="922" cy="376" r="22" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
+  <text x="922" y="381" text-anchor="middle" class="sf" font-size="15" font-style="italic" fill="#111111">a<tspan font-style="italic" font-size="11" dy="4">F</tspan></text>
+</svg>
