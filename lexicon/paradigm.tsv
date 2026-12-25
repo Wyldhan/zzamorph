@@ -1,0 +1,100 @@
+cell_id	applies_to	tense	aspect	mood	evid	subj	obj	prefix	stem	strip_e	suffix	ey_neg
+prs.1sg	all	Prs		Ind		1Sg		-	s1	1	ena	nê
+prs.2sgm	all	Prs		Ind		2SgM		-	s1	1	enî	nê
+prs.2sgf	all	Prs		Ind		2SgF		-	s1	1	ena	nê
+prs.3sgm	all	Prs		Ind		3SgM		-	s1	1	eno	nê
+prs.3sgf	all	Prs		Ind		3SgF		-	s1	1	ena	nê
+prs.pl	all	Prs		Ind		Pl		-	s1	1	enê	nê
+pst.1sg	intr	Pst		Ind		1Sg		-	s3	0	a	nê
+pst.2sgm	intr	Pst		Ind		2SgM		-	s3	0	î	nê
+pst.2sgf	intr	Pst		Ind		2SgF		-	s3	0	a	nê
+pst.3sgm	intr	Pst		Ind		3SgM		-	s3	0		nê
+pst.3sgf	intr	Pst		Ind		3SgF		-	s3	0	e	nê
+pst.pl	intr	Pst		Ind		Pl		-	s3	0	ê	nê
+pst.tr.objm	tr	Pst		Ind			3SgM	-	s3	0		nê
+pst.tr.objf	tr	Pst		Ind			3SgF	-	s3	0	e	nê
+pst.tr.objpl	tr	Pst		Ind			3Pl	-	s3	0	î	nê
+prf.tr.objm	tr	Prs	Prf	Ind			3SgM	-	s3	0	o	nê
+prf.tr.objf	tr	Prs	Prf	Ind			3SgF	-	s3	0	a	nê
+prf.tr.objpl	tr	Prs	Prf	Ind			3Pl	-	s3	0	ê	nê
+fut.1sg	all	Fut		Ind		1Sg		do bi	s2	1	î	do nê
+fut.2sgm	all	Fut		Ind		2SgM		do bi	s2	1	î	do nê
+fut.2sgf	all	Fut		Ind		2SgF		do bi	s2	1	a	do nê
+fut.3sgm	all	Fut		Ind		3SgM		do bi	s2	1	o	do nê
+fut.3sgf	all	Fut		Ind		3SgF		do bi	s2	1	a	do nê
+fut.pl	all	Fut		Ind		Pl		do bi	s2	1	ê	do nê
+imp.2sg	all	Prs		Imp		2Sg		bi	s2	0	@e	me
+imp.2pl	all	Prs		Imp		2Pl		bi	s2	1	ê	me
+plp.1sg	intr	Pst	Prf	Ind		1Sg		-	inf	0	bîya	nê
+plp.2sgm	intr	Pst	Prf	Ind		2SgM		-	inf	0	bîyî	nê
+plp.2sgf	intr	Pst	Prf	Ind		2SgF		-	inf	0	bîye	nê
+plp.3sgm	intr	Pst	Prf	Ind		3SgM		-	inf	0	bî	nê
+plp.3sgf	intr	Pst	Prf	Ind		3SgF		-	inf	0	bîye	nê
+plp.pl	intr	Pst	Prf	Ind		Pl		-	inf	0	bîyê	nê
+prf.1sg	intr	Prs	Prf	Ind		1Sg		-	s3	0	a	nê
+prf.2sgm	intr	Prs	Prf	Ind		2SgM		-	s3	0	ê	nê
+prf.2sgf	intr	Prs	Prf	Ind		2SgF		-	s3	0	a	nê
+prf.3sgm	intr	Prs	Prf	Ind		3SgM		-	s3	0	o	nê
+prf.3sgf	intr	Prs	Prf	Ind		3SgF		-	s3	0	a	nê
+prf.pl	intr	Prs	Prf	Ind		Pl		-	s3	0	ê	nê
+nfp.1sg	intr	Pst	Prf	Ind	Nfh	1Sg		-	inf	0	bîya	nê
+nfp.2sgm	intr	Pst	Prf	Ind	Nfh	2SgM		-	inf	0	bîyê	nê
+nfp.2sgf	intr	Pst	Prf	Ind	Nfh	2SgF		-	inf	0	bîya	nê
+nfp.3sgm	intr	Pst	Prf	Ind	Nfh	3SgM		-	inf	0	bîyo	nê
+nfp.3sgf	intr	Pst	Prf	Ind	Nfh	3SgF		-	inf	0	bîya	nê
+nfp.pl	intr	Pst	Prf	Ind	Nfh	Pl		-	inf	0	bîyê	nê
+plp.tr.objm	tr	Pst	Prf	Ind			3SgM	-	inf	0	bî	nê
+plp.tr.objf	tr	Pst	Prf	Ind			3SgF	-	inf	0	ibî	nê
+plp.tr.objpl	tr	Pst	Prf	Ind			3Pl	-	inf	0	îbî	nê
+ipfv	all	Pst	Ipfv	Ind		all		-	inf	0	êne	nê
+fpf	all	Fut	Prf	Ind		all		do bi	inf	0	êne	do nê
+imp.ind.3sg	all	Prs		Imp		3Sg		bi	s2	1	o	me
+imp.ind.3pl	all	Prs		Imp		3Pl		bi	s2	1	ê	me
+nfp.tr.objm	tr	Pst	Prf	Ind	Nfh		3SgM	-	inf	0	bî	nê
+nfp.tr.objf	tr	Pst	Prf	Ind	Nfh		3SgF	-	inf	0	ibî	nê
+nfp.tr.objpl	tr	Pst	Prf	Ind	Nfh		3Pl	-	inf	0	îbî	nê
+sbj.1sg	all	Prs		Sbj		1Sg		bi	s2	1	î	nê
+sbj.2sgm	all	Prs		Sbj		2SgM		bi	s2	1	î	nê
+sbj.2sgf	all	Prs		Sbj		2SgF		bi	s2	1	a	nê
+sbj.3sgm	all	Prs		Sbj		3SgM		bi	s2	1	o	nê
+sbj.3sgf	all	Prs		Sbj		3SgF		bi	s2	1	a	nê
+sbj.pl	all	Prs		Sbj		Pl		bi	s2	1	ê	nê
+sbjipf	all	Pst	Ipfv	Sbj		all		bi	inf	0	êne	nê
+pst.tr.obj1sg	tr	Pst		Ind			1Sg	-	s3	0	a	nê
+pst.tr.obj2sgm	tr	Pst		Ind			2SgM	-	s3	0	î	nê
+pst.tr.obj2sgf	tr	Pst		Ind			2SgF	-	s3	0	a	nê
+prf.tr.obj1sg	tr	Prs	Prf	Ind			1Sg	-	s3	0	a	nê
+prf.tr.obj2sgm	tr	Prs	Prf	Ind			2SgM	-	s3	0	î	nê
+prf.tr.obj2sgf	tr	Prs	Prf	Ind			2SgF	-	s3	0	a	nê
+plp.tr.obj1sg	tr	Pst	Prf	Ind			1Sg	-	inf	0	bî	nê
+plp.tr.obj2sgm	tr	Pst	Prf	Ind			2SgM	-	inf	0	îbî	nê
+plp.tr.obj2sgf	tr	Pst	Prf	Ind			2SgF	-	inf	0	ibî	nê
+nfp.tr.obj1sg	tr	Pst	Prf	Ind	Nfh		1Sg	-	inf	0	bî	nê
+nfp.tr.obj2sgm	tr	Pst	Prf	Ind	Nfh		2SgM	-	inf	0	îbî	nê
+nfp.tr.obj2sgf	tr	Pst	Prf	Ind	Nfh		2SgF	-	inf	0	ibî	nê
+sbjprf.1sg	intr	Prs	Prf	Sbj		1Sg		-	inf	0	ba	nê
+sbjprf.2sgm	intr	Prs	Prf	Sbj		2SgM		-	inf	0	bî	nê
+sbjprf.2sgf	intr	Prs	Prf	Sbj		2SgF		-	inf	0	ba	nê
+sbjprf.3sgm	intr	Prs	Prf	Sbj		3SgM		-	inf	0	bo	nê
+sbjprf.3sgf	intr	Prs	Prf	Sbj		3SgF		-	inf	0	ba	nê
+sbjprf.pl	intr	Prs	Prf	Sbj		Pl		-	inf	0	bê	nê
+sbjprf.tr.objm	tr	Prs	Prf	Sbj			3SgM	-	inf	0	bo	nê
+sbjprf.tr.objf	tr	Prs	Prf	Sbj			3SgF	-	inf	0	ba	nê
+sbjprf.tr.objpl	tr	Prs	Prf	Sbj			3Pl	-	inf	0	bê	nê
+sbjprf.tr.obj1sg	tr	Prs	Prf	Sbj			1Sg	-	inf	0	ba	nê
+sbjprf.tr.obj2sgm	tr	Prs	Prf	Sbj			2SgM	-	inf	0	bî	nê
+sbjprf.tr.obj2sgf	tr	Prs	Prf	Sbj			2SgF	-	inf	0	ba	nê
+sbjplp	all	Pst	Prf	Sbj		all		-	inf	0	bîyayêne	nê
+dosbjprf.1sg	intr	Prs	Prf	Sbj		1Sg		do	inf	0	ba	do nê
+dosbjprf.2sgm	intr	Prs	Prf	Sbj		2SgM		do	inf	0	bî	do nê
+dosbjprf.2sgf	intr	Prs	Prf	Sbj		2SgF		do	inf	0	ba	do nê
+dosbjprf.3sgm	intr	Prs	Prf	Sbj		3SgM		do	inf	0	bo	do nê
+dosbjprf.3sgf	intr	Prs	Prf	Sbj		3SgF		do	inf	0	ba	do nê
+dosbjprf.pl	intr	Prs	Prf	Sbj		Pl		do	inf	0	bê	do nê
+dosbjprf.tr.objm	tr	Prs	Prf	Sbj			3SgM	do	inf	0	bo	do nê
+dosbjprf.tr.objf	tr	Prs	Prf	Sbj			3SgF	do	inf	0	ba	do nê
+dosbjprf.tr.objpl	tr	Prs	Prf	Sbj			3Pl	do	inf	0	bê	do nê
+dosbjprf.tr.obj1sg	tr	Prs	Prf	Sbj			1Sg	do	inf	0	ba	do nê
+dosbjprf.tr.obj2sgm	tr	Prs	Prf	Sbj			2SgM	do	inf	0	bî	do nê
+dosbjprf.tr.obj2sgf	tr	Prs	Prf	Sbj			2SgF	do	inf	0	ba	do nê
+dosbjplp	all	Pst	Prf	Sbj		all		do	inf	0	bîyayêne	do nê

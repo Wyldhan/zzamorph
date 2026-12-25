@@ -1,0 +1,17 @@
+ZzaMorph lexc sources (build D215, 2026-12-25). Requires HFST 3.x.
+
+The files are gzip-compressed: run "gunzip -k *.lexc.gz" first (or regenerate them with "sh build.sh").
+
+Compile one network (same for every .lexc file):
+  hfst-lexc zza_verbs.lexc -o zza_verbs.hfst            # generator: analysis -> word
+  hfst-invert zza_verbs.hfst -o zza_verbs_inv.hfst      # analyzer: word -> analysis
+
+Analyze a word:
+  echo "kerdîme" | hfst-lookup -q zza_verbs_inv.hfst
+Generate a form:
+  echo "<analysis string>" | hfst-lookup -q zza_verbs.hfst
+
+Files: zza_{verbs,nouns,adj,closed}.lexc   all forms, variants included
+       zza_*_std.lexc                      standard layer
+       zza_turetme.lexc                    derivation
+       zza_demir.lexc                      fallback, use only if the others give no analysis

@@ -1,0 +1,12 @@
+word	lemma	upos	tag	reason
+hadê	hadê	INTJ		Fixed: interjection "come on", not a ha+dê fusion
+hade	hadê	INTJ	Var	Fixed: interjection, variant of hadê
+hayde	hayde	INTJ		Fixed: interjection "come on"
+handê	hende	ADV	Var	Fixed: "this much", variant of hende
+hande	hende	ADV	Var	Fixed: "this much", variant of hende
+hinde	hende	ADV	Var	Fixed: "this much", variant of hende
+cêra	cêra	ADV		Fixed: "separate"; not a ci+ra fusion
+desinde	desinde	ADV		Fixed: "at once, immediately"
+raverde	raverdayene	VERB	Prs+Imp+2Sg+Var	Fixed: imperative 2Sg of raverdayene without bi- (standard rabiverde)
+raverdê	raverdayene	VERB	Prs+Imp+2Pl+Var	Fixed: imperative 2Pl of raverdayene without bi- (standard rabiverdê)
+pêrdê	pêr	N	Ez+Dê+Var+Dial	Fixed: dialect noun pêr "father" + ezafe -dê

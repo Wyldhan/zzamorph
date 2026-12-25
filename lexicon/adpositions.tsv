@@ -1,0 +1,73 @@
+adposition	kind	function	example	priority	source_class	source	variant_sources
+bi	önedat	instrument (with); direction (to, with place names)		1	ours	Rastnuştiş 5.1.1	Kırkan:prepositional
+bê	önedat	without		1	ours	Rastnuştiş 5.1.2	Malmîsanij/Kaçan:prepositional; Kırkan:prepositional
+se, sey	önedat	like, as much as		1	ours	Rastnuştiş 5.1.3	
+se, sey	önedat	like, as much as		1	ours	Rastnuştiş 5.1.3	Kırkan:prepositional
+pê	önedat	with (instrument)		1	ours	Rastnuştiş 5.1.4	Kırkan:prepositional
+ver bi	önedat öbeği	towards		1	ours	Rastnuştiş 5.1.5	Kırkan:prepositional
+rê	artedat	direction (to, for)		1	ours	Rastnuştiş 5.2.1; Malmîsanij 3.7.2.1	Kırkan:postpositional
+r' (ro, ra, re)	artedat (kopulayla birleşir)	location		1	ours	Rastnuştiş 5.2.2	
+r' (ro, ra, re)	artedat (kopulayla birleşir)	location		1	ours	Rastnuştiş 5.2.2	ours:artedat; Malmîsanij/Kaçan:peyedatî; Kırkan:peyedat
+r' (ro, ra, re)	artedat (kopulayla birleşir)	location		1	ours	Rastnuştiş 5.2.2	
+de	artedat	location (in, at)		1	ours	Rastnuştiş 5.2.3; Malmîsanij 3.7.2.2	Malmîsanij/Kaçan:postpositional; Kırkan:postpositional
+der	artedat	location (in, inside)		1	ours	Rastnuştiş 5.2.4	Kırkan:postpositional
+ro	artedat	from (off a surface), onto		1	ours	Rastnuştiş 5.2.6	Malmîsanij/Kaçan:postpositional; Kırkan:prepositional; Kırkan:postpositional
+ya	artedat	ile		1	ours	Rastnuştiş 5.2.7	Kırkan:prepositional; Kırkan:postpositional
+a	artedat	to, with (short form)		1	ours	Rastnuştiş 5.2.8	Malmîsanij/Kaçan:prepositional; Kırkan:postpositional
+bi ... ra	çift	together with		1	ours	Rastnuştiş 5.3.1	Malmîsanij/Kaçan:bazine
+di ... de	çift	-de		1	ours	Rastnuştiş 5.3.2; Malmîsanij 3.7.2.2	
+ede ... de	çift	-de		1	ours	Rastnuştiş 5.3.3	
+a ... ra	çift	-e		1	ours	Rastnuştiş 5.3.4	Malmîsanij/Kaçan:bazine
+beyntarê ... de	çift	between		1	ours	Rastnuştiş 5.3.5	Malmîsanij/Kaçan:bazine
+bi ... ya, bi ... a	çift	together with		1	ours	Rastnuştiş 5.3.6	
+bi ... ya, bi ... a	çift	together with		1	ours	Rastnuştiş 5.3.6	
+bi ... bê, ebi ... bê	çift	with (instrument, emphatic)		1	ours	Rastnuştiş 5.3.7	Malmîsanij/Kaçan:bazine
+bi ... bê, ebi ... bê	çift	with (instrument, emphatic)		1	ours	Rastnuştiş 5.3.7	
+peyê ... ra	çift	from behind		1	ours	Rastnuştiş 5.3.8	
+bahdê	veredatî	after		2	Malmîsanij/Kaçan	Kaçan 2018 table 1	
+bê/bîye	veredatî	without		2	Malmîsanij/Kaçan	Kaçan 2018 table 1	
+bi (araç)	veredatî	ile		2	Malmîsanij/Kaçan	Kaçan 2018 table 1	
+bi (birliktelik)	veredatî	with, together		2	Malmîsanij/Kaçan	Kaçan 2018 table 1	
+mîyan	peyedatî	into, among		2	Malmîsanij/Kaçan	Kaçan 2018 table 2	Kırkan:postpositional
+bi ... wa	bazine	with, together		2	Malmîsanij/Kaçan	Kaçan 2018 table 3	
+bado	veredat	dima, demê ameyoxî de		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+be/ve	veredat	verê xo dayene		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+be/ve	veredat	verê xo dayene		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+di	veredat	dîyarkerdiş		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+ere-era	veredat	verê xo dayene		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+fenî	veredat	sey, manend		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+hawayê	veredat	sey, manend		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+hendê	veredat	mîqdar, derece		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+heta	veredat	wext, heya		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+qandê	veredat	sebeb		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+qeybe	veredat	sebeb		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+seba	veredat	sebeb		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+seke	veredat	sey, teşbîh		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+semedê	veredat	sebeb		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+tewrê	veredat	pîyayîye		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+vera	veredat	vernî, cayê ci, hember		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+verê	veredat	verê cû		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+xêncê	veredat	xeyrî, teber		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 211-212	
+re	peyedat	rewşa mendene		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 213-214	
+reyde	peyedat	pîyayîye		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 213-214	
+reyra	peyedat	pîyayîye		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 213-214	
+a … ra	bazinedat	verê xo dayene		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+beyntarê … de	bazinedat	mabên		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+bi … [y]a	bazinedat	pîyayîye		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+bi … bê	bazinedat	pîyayîye		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+bi … ra	bazinedat	pîyayîye		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+di … de	bazinedat	rewşa mendişî		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+herunda … de	bazinedat	ca de		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+hetê … ra	bazinedat	vera …yî		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+mabênê … de	bazinedat	beyntare		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+pa … [y]a	bazinedat	pîyayîye		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+pey … de	bazinedat	peynîye …		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+peyê … ra	bazinedat	peynîye …		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+pê … [y]a	bazinedat	pîyayîye, wasite		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+rîdê … ra	bazinedat	sebeb, amanc		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+qandê … [y]a	bazinedat	sebeb, amanc		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+qandê … rê	bazinedat	sebeb, amanc		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+semedê … ra	bazinedat	sebeb, amanc		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+semedê … [y]a	bazinedat	sebeb, amanc		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+seba … ya	bazinedat	sebeb, amanc		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	
+û … [y]a	bazinedat	pîyayîye		3	Kırkan	Kırkan 2021 Zazakî de Edatî p. 214-215	

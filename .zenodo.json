@@ -1,0 +1,10 @@
+{
+  "title": "ZzaMorph: a finite-state morphological analyzer and generator for Zazaki",
+  "upload_type": "software",
+  "creators": [{"name": "Yildizhan, Veysel", "orcid": "0000-0002-0419-2789"}],
+  "description": "HFST-based morphological analyzer and generator for Zazaki (Kirmancki, Kirdki, Dimilki). Code: PolyForm Noncommercial 1.0.0. Data and text: CC BY-NC 4.0.",
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "language": "eng",
+  "keywords": ["Zazaki", "Kirmancki", "morphological analyzer", "HFST", "finite-state transducer", "Universal Dependencies"]
+}

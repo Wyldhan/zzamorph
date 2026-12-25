@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZzaMorph demo</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}
+input[type=text]{width:100%;box-sizing:border-box;padding:.5rem;font-size:1rem}
+button{margin:.5rem .5rem 0 0;padding:.4rem 1rem}
+li{font-family:ui-monospace,monospace;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<p><button id="lang">Zazakî</button></p>
+<h1>ZzaMorph</h1>
+<p id="tag"></p>
+<p><small>Limited demo version. Full service: <a href="https://nlp.vacorpus.com">nlp.vacorpus.com</a>.
+Non-commercial use, attribution required. &copy; Veysel Yildizhan, ORCID 0000-0002-0419-2789.</small></p>
+<input type="text" id="q" maxlength="200">
+<label><input type="checkbox" id="std"> <span id="stdl"></span></label><br>
+<button id="an"></button><button id="ge"></button>
+<ul id="out"></ul>
+<script>
+const T = {
+  en: {tag: 'HFST-based bidirectional morphological analyzer', ph: 'word: kewena, lajêk, do bikerê… / analysis string',
+       an: 'Analyze', ge: 'Generate', std: 'Standard only', none: 'No analysis found', other: 'Zazakî'},
+  zza: {tag: 'Analîzkerê morfolojîkî yê dîhetî yo ke bingeyê HFSTî ser o yo', ph: 'çekuye: kewena, lajêk, do bikerê…',
+        an: 'Analîz bike', ge: 'Antiş', std: 'Tena standard', none: 'Analîz çin o', other: 'English'}
+};
+let lang = 'en';
+const $ = id => document.getElementById(id);
+function draw() {
+  const t = T[lang];
+  document.documentElement.lang = lang === 'zza' ? 'zza' : 'en';
+  $('tag').textContent = t.tag; $('q').placeholder = t.ph; $('an').textContent = t.an;
+  $('ge').textContent = t.ge; $('stdl').textContent = t.std; $('lang').textContent = t.other;
+}
+async function run(mode) {
+  const r = await fetch('/api/' + mode + '?q=' + encodeURIComponent($('q').value) + '&std=' + ($('std').checked ? 1 : 0));
+  const d = await r.json();
+  const items = d.error ? [d.error] : d.results.length ? d.results : [T[lang].none];
+  $('out').replaceChildren(...items.map(x => Object.assign(document.createElement('li'), {textContent: x})));
+}
+$('an').onclick = () => run('analyze');
+$('ge').onclick = () => run('generate');
+$('q').onkeydown = e => { if (e.key === 'Enter') run('analyze'); };
+$('lang').onclick = () => { lang = lang === 'en' ? 'zza' : 'en'; draw(); };
+draw();
+</script>
+</body>
+</html>

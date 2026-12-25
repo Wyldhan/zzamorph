@@ -1,0 +1,29 @@
+lemma	cell_id	affirmative	negative	source
+abîyayene	prs.3sgm	abeno	nêabeno	Kari table (3.sg stem+o)
+ameyene	prs.3sgm	yeno	nêno	Kari table (3.sg stem+o)
+ardene	imp.2sg	bîyare	meyare	Kari table
+cigirîyayene	pst.3sgm	cigîrîya	cinêgîrîya	Kari table
+eştene	imp.2sg	bierze	merze	Kari table
+haydarbîyene	pst.3sgm	haydarbîya	haydarnêbî	Kari table
+kiriştene	imp.2sg	bikirişe	mekirişîye	Kari table
+pêşîyayene	imp.2sg	pêşêre	pêmeşere	Kari table
+raameyene	prs.3sgm	raêno	ranêno	Kari table (3.sg stem+o)
+raardene	prs.3sgm	raareno	ranêareno	Kari table (3.sg stem+o)
+rêstene	ipfv	restêne	nêrestêne	Kari table
+rêstene	prs.3sgm	reseno	nêreseno	Kari table (3.sg stem+o)
+şîyene	imp.2sg	şêre	meşere	Kari table
+têbestene	imp.2sg	têbibesne	têmebestne	Kari table
+têbestene	prs.3sgm	têbestno	tênêbestno	Kari table (3.sg stem+o)
+têvdayene	prs.3sgm	têvdano	têvnêdeno	Kari table (3.sg stem+o)
+weameyene	imp.2sg	webêre	wemebêre	Kari table
+weameyene	prs.3sgm	weêno	wenîno	Kari table (3.sg stem+o)
+weberdene	prs.3sgm	webeno	wenêbeno	Kari table (3.sg stem+o)
+wenayene	imp.2sg	webine	wemene	Kari table
+ewnîyayene	imp.2sg	biewnîye	mewnîye	Kundo 2026-12-18 (D144): standard imperative biewnîye (not biewne/biewnî); negative me+ewnîye (merze pattern)
+ewnîyayene	imp.2pl	biewnîyê	mewnîyê	Kundo 2026-12-18 (D144): 2sg consistent with biewnîye
+nîyadayene	imp.2sg	nîyade	nîyamede	Kundo 2026-12-18 (D144, D145): correct imperative nîyade (no bi-); negative nîyamede (me- goes between nîya and da; menîyade is wrong)
+nîyadayene	imp.2pl	nîyadê	nîyamedê	Kundo 2026-12-18 (D144, D145): 2sg consistent with nîyade / nîyamede; menîyadê is wrong
+bîyene	imp.ind.3sg	bibo	mebo	D198 (D162/D163): bîyene s2=ber was a Karî error; indirect imperative bibo / mebo (bibero belongs to berdene)
+bîyene	imp.ind.3pl	bibê	mebê	D198 (D162/D163): bîyene indirect imperative plural bibê / mebê
+haydarbîyene	imp.ind.3sg	haydarbibo	haydarmebo	D198 (D162/D163): haydarbîyene indirect imperative with stem bib-
+haydarbîyene	imp.ind.3pl	haydarbibê	haydarmebê	D198 (D162/D163): haydarbîyene indirect imperative plural with stem bib-

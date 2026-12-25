@@ -1,0 +1,98 @@
+lemma	cell_id	affirmative	negative	source
+bîyene	sbj.3sgm	bo	nêbo	Kundo 2026-12-08 allomorph; corpus KKV.txt (bi- dropped, 2120 occurrences)
+bîyene	sbj.3sgf	bo	nêbo	Kundo 2026-12-08 allomorph; corpus KKV.txt
+ameyene	prs.1sg	êna		Corpus KKV.txt (êno 722, êna 246, ênê 294, ênî 30): y-deletion; allomorph, standard yeno (D99)
+ameyene	prs.2sgm	ênî		Corpus KKV.txt (êno 722, êna 246, ênê 294, ênî 30): y-deletion; allomorph, standard yeno (D99)
+ameyene	prs.2sgf	êna		Corpus KKV.txt (êno 722, êna 246, ênê 294, ênî 30): y-deletion; allomorph, standard yeno (D99)
+ameyene	prs.3sgm	êno		Corpus KKV.txt (êno 722, êna 246, ênê 294, ênî 30): y-deletion; allomorph, standard yeno (D99)
+ameyene	prs.3sgf	êna		Corpus KKV.txt (êno 722, êna 246, ênê 294, ênî 30): y-deletion; allomorph, standard yeno (D99)
+ameyene	prs.pl	ênê		Corpus KKV.txt (êno 722, êna 246, ênê 294, ênî 30): y-deletion; allomorph, standard yeno (D99)
+ameyene	pst.3sgf	ama	nêama	Kundo 2026-12-09: ama = dialect form of ameyene (homonymous with the conjunction ama); cell guessed, awaiting verification
+niştene	ipfv	nîştêne	nênîştêne	Kundo 2026-12-09 from the sentence: nîştêne ro (corpus, 41)
+ameyene	ipfv	amêne	nêamêne	Kundo 2026-12-09 from the sentence; corpus 445
+ameyene	ipfv	amayêne	nêamayêne	corpus 54
+ameyene	prf.3sgm	amo	nêamo	Kundo 2026-12-09: amo/nêamo = prf.3sgm allomorph of ameyene (ameyo)
+kerdene	imp.2sg	bike	meke	Kundo 2026-12-17 (add those frequent in the corpus): bi- + s1 (ke); corpus: bike 10048, meke 4545; rule output bikere 925, mekere 309
+şîyene	imp.2sg	şo	meşo	Kundo 2026-12-17 (add those frequent in the corpus): corpus: şo 4479, meşo 536; rule output şêre 76
+şîyene	prs.1sg	şona	nêşona	Kundo 2026-12-17 (add those frequent in the corpus): corpus: şona 3642; standard şina 2727
+şîyene	prs.2sgm	şonî	nêşonî	Kundo 2026-12-17 (add those frequent in the corpus): corpus: şonî 753; standard şinî 798
+şîyene	prs.2sgf	şona	nêşona	Kundo 2026-12-17 (add those frequent in the corpus): corpus: şona 3642
+şîyene	prs.3sgm	şono	nêşono	Kundo 2026-12-17 (add those frequent in the corpus): corpus: şono 6335; standard şino 3566
+şîyene	prs.3sgf	şona	nêşona	Kundo 2026-12-17 (add those frequent in the corpus): corpus: şona 3642
+şîyene	prs.pl	şonê	nêşonê	Kundo 2026-12-17 (add those frequent in the corpus): corpus: şonê 2319; standard şinê 2074
+ewnîyayene	imp.2sg	biewnî	meewnî	D144 (Kundo 2026-12-18): old generation, standard biewnîye; corpus order biewnî 661, meewnî 11227
+ewnîyayene	imp.2pl	biewnîyê	meewnîyê	D144: old negative meewnîyê, standard mewnîyê
+nîyadayene	imp.2sg	nîyabide		D145: negative nîyamede is now standard (istisna.tsv); D144 (Kundo 2026-12-18): old generation, standard nîyade; corpus order nîyamede 3331, nîyabide 6974
+nîyadayene	imp.2pl	nîyabidê		D145: negative nîyamedê is now standard; D144: old generation, standard nîyadê
+kerdene	sbj.pl	bikîy	nêkîy	D146 MEB Kurdî 5-8 (Yıldırım 2012): short subjunctive stem bik-/nêk- + -îy (Kurdî 7 p. 11 "ganî ma … bikîy"; "kay nêkîy")
+kerdene	imp.2pl	bikîn		D146 MEB Kurdî 5-8 (Yıldırım 2012): short stem + -în ("şirove bikîn")
+dekerdene	sbj.pl	dekîy		D146 MEB Kurdî 5-8 (Yıldırım 2012): short stem dek- + -îy
+dekerdene	imp.2pl	dekîn		D146 MEB Kurdî 5-8 (Yıldırım 2012): short stem dek- + -în
+şîyene	sbj.1sg	şirî		D146 MEB Kurdî 5-8 (Yıldırım 2012): subjunctive stem şir- (standard şêr-)
+şîyene	sbj.2sgm	şirî		D146 MEB Kurdî 5-8 (Yıldırım 2012): subjunctive stem şir-
+şîyene	sbj.2sgf	şira		D146 MEB Kurdî 5-8 (Yıldırım 2012): subjunctive stem şir- ("ti do … şira", Kurdî 5)
+şîyene	sbj.3sgm	şiro		D146 MEB Kurdî 5-8 (Yıldırım 2012): subjunctive stem şir- ("Eke … şiro yewna welat", Kurdî 6)
+şîyene	sbj.3sgf	şira		D146 MEB Kurdî 5-8 (Yıldırım 2012): subjunctive stem şir-
+şîyene	sbj.pl	şirê		D146 MEB Kurdî 5-8 (Yıldırım 2012): subjunctive stem şir- ("bê ma şirê keyeyê ma", Kurdî 6)
+rakewtene	imp.2sg	rakewe		D146 MEB Kurdî 5-8 (Yıldırım 2012): no bi- in preverbal imperative ("Westa Necar, rakewe", Kurdî 7)
+rakewtene	sbj.1sg	rakewa		D146 MEB Kurdî 5-8 (Yıldırım 2012): no bi- in preverbal subjunctive ("verê ke rakewa", Kurdî 6)
+rakewtene	sbj.pl	rakewîy		D146 MEB Kurdî 5-8 (Yıldırım 2012): no bi- + -îy ("ganî ma rew rakewîy", Kurdî 7)
+ronayene	imp.2pl	ronîn		D146 MEB Kurdî 5-8 (Yıldırım 2012): preverb ro-, no bi- + -în ("nîşanê rast … ronîn", Kurdî 5)
+viraştene	imp.2pl	virazîn		D146 MEB Kurdî 5-8 (Yıldırım 2012): no bi- + -în ("cumleyanê rastan virazîn")
+vetene	imp.2pl	vejîn		D146 MEB Kurdî 5-8 (Yıldırım 2012): no bi- + -în
+verdayene	imp.2pl	verdîn		D146 MEB Kurdî 5-8 (Yıldırım 2012): no bi- + -în
+vîyarnayene	imp.2pl	vîyarnîn		D146 MEB Kurdî 5-8 (Yıldırım 2012): no bi- + -în
+vatene	imp.2pl	vajîn		D147 MEB Kurdî 5-8 (Yıldırım 2012): no bi- + -în (Kurdî 8 p. 71)
+kerdene	sbj.pl	bikîn	nêkîn	D147 MEB Kurdî 5-8 (Yıldırım 2012): short stem + -în, subjunctive plural (Kurdî 7 p. 53)
+şîyene	sbj.1sg	şira		D147 MEB Kurdî 5-8 (Yıldırım 2012): ez ... şira (Kurdî 5 p. 131, Kurdî 6 p. 31)
+rakewtene	sbj.1sg	rakewî		D147 MEB Kurdî 5-8 (Yıldırım 2012): no bi- (Kurdî 6 p. 44)
+rakewtene	sbj.2sgm	rakewî		D147 MEB Kurdî 5-8 (Yıldırım 2012): no bi- (Kurdî 6 p. 44)
+bîyene	sbj.pl	bibîy	nêbîy	D147 MEB Kurdî 5-8 (Yıldırım 2012): bib- + -îy
+bîyene	sbj.pl	bibîn	nêbîn	D147 MEB Kurdî 5-8 (Yıldırım 2012): bib- + -în
+şayene	prs.pl	şênê	nêşênê	D147 MEB Kurdî 5-8 (Yıldırım 2012): stem şên-
+şayene	prs.pl	şênîy	nêşênîy	D147 MEB Kurdî 5-8 (Yıldırım 2012): şên- + -îy
+vîyartene	pst.pl	vîyartîy		D147 MEB Kurdî 5-8 (Yıldırım 2012): intransitive use (Kurdî 8 p. 58)
+şutene	prs.1sg	şuwena	nêşuwena	D147 MEB Kurdî 5-8 (Yıldırım 2012): stem şuw- (Kurdî 7 p. 47)
+şutene	prs.1sg	şuna	nêşuna	D147 MEB Kurdî 5-8 (Yıldırım 2012): stem şun- (Kurdî 5 p. 65)
+herikîyayene	prs.3sgm	herikêno		D147 MEB Kurdî 5-8 (Yıldırım 2012): -îye- > -ê- (Kurdî 6 p. 95)
+kewtene	plp.3sgm	kewtibî		D147 MEB Kurdî 5-8 (Yıldırım 2012): -ibî (Kurdî 7 p. 48)
+kewtene	plp.3sgf	kewtibî		D147 MEB Kurdî 5-8 (Yıldırım 2012): -ibî (Kurdî 7 p. 48, subject Gule)
+şîyene	sbj.pl	şime		D147 MEB Kurdî 5-8 (Yıldırım 2012): verê ke ma şime (Kurdî 5 p. 134)
+şayene	ipfv	şêyaynê	nêşêyaynê	D147 MEB Kurdî 5-8 (Yıldırım 2012): stem şêyay- (Kurdî 8 p. 8)
+wurzayene	prs.1sg	werzena		D147 MEB Kurdî 5-8 (Yıldırım 2012): stem werz- (Kurdî 8 p. 68)
+wurzayene	prs.3sgm	werzeno		D147 MEB Kurdî 5-8 (Yıldırım 2012): stem werz-
+wurzayene	prs.pl	werzenê		D147 MEB Kurdî 5-8 (Yıldırım 2012): stem werz-
+akewtene	plp.3sgm	akewtîbî	anêkewtîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+çerdene	plp.3sgm	çerdîbî	nêçerdîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+dekewtene	plp.3sgm	dekewtîbî	denêkewtîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+deniştene	plp.3sgm	deniştîbî	denêniştîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+kewtene	plp.3sgm	kewtîbî	nêkewtîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+mendene	plp.3sgm	mendîbî	nêmendîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+merdene	plp.3sgm	merdîbî	nêmerdîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+niştene	plp.3sgm	niştîbî	nêniştîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+pakewtene	plp.3sgm	pakewtîbî	panêkewtîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+paniştene	plp.3sgm	paniştîbî	panêniştîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+pêkewtene	plp.3sgm	pêkewtîbî	pênêkewtîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+rakewtene	plp.3sgm	rakewtîbî	ranêkewtîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+rokewtene	plp.3sgm	rokewtîbî	ronêkewtîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+roniştene	plp.3sgm	roniştîbî	ronêniştîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+takewtene	plp.3sgm	takewtîbî	tanêkewtîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+têkewtene	plp.3sgm	têkewtîbî	tênêkewtîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+vindetene	plp.3sgm	vindetîbî	nêvindetîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+wegirewtene	plp.3sgm	wegirewtîbî	wenêgirewtîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+weniştene	plp.3sgm	weniştîbî	wenêniştîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+wutene	plp.3sgm	wutîbî	nêwutîbî	Karî table (allomorph), D29; D187: moved from istisna.tsv
+abîyayene	plp.3sgm	abîbî	anêbîbî	Kari table (old exception, D190): general rule (epenthetic y) is standard
+cigirîyayene	plp.3sgm	cigîrîyaybî	cinêgîrîyaybî	Kari table (old exception, D190): general rule (epenthetic y) is standard
+çîrbîyene	plp.3sgm	çîrbîyîbî	çîrnêbîyîbî	Kari table (old exception, D190): general rule (epenthetic y) is standard
+deverdîyayene	plp.3sgm	deverdîbî	denêverdîbî	Kari table (old exception, D190): general rule (epenthetic y) is standard
+padîyayene	plp.3sgm	padîbî	panêdîbî	Kari table (old exception, D190): general rule (epenthetic y) is standard
+poşîyayene	plp.3sgm	poşîbî	ponêşîbî	Kari table (old exception, D190): general rule (epenthetic y) is standard
+tadîyayene	plp.3sgm	tadîbî	tanêdîbî	Kari table (old exception, D190): general rule (epenthetic y) is standard
+veradîyayene	plp.3sgm	veradîbî	veranêdîbî	Kari table (old exception, D190): general rule (epenthetic y) is standard
+wedîyayene	plp.3sgm	wedîbî	wenêdîbî	Kari table (old exception, D190): general rule (epenthetic y) is standard
+dîyene	plp.tr.objpl	dîbî	nêdîbî	Kari table (old exception, D192): general rule (epenthetic y) is standard
+rêstene	plp.tr.objpl	restîbî	nêrestîbî	Kari table (old exception, D192): general rule (epenthetic y) is standard
+kewtene	sbjprf.1sg		nêkewtîba	D208 Vate corpus (form with linking vowel)
+mendene	sbjprf.3sgm	mendibo		D208 Vate corpus (form with linking vowel)
+vetene	sbjprf.tr.objm		nêvetibo	D208 Vate corpus (form with linking vowel)

@@ -1,0 +1,38 @@
+form	upos	feature	meaning_tr	note
+Ax	INTJ			
+vizêrî	ADV	time		
+şan	NOUN			gender/class unclear; the expression "vizêrî şan"
+de	ADP	locative, postposition		"şan de"
+Ayşe	PROPN			
+nê	DET	demonstrative, oblique		"nê kitabê"
+kitabê	NOUN	masculine, ezafe -ê		kitab + ê (ezafe) + rindî (D36)
+rindî	ADJ			
+da	VERB	dayene pst.tr.objm		agrees with the engine
+mi	PRON	1sg oblique		"min" before a vowel (D36)
+çunke	SCONJ			
+ez	PRON	1sg direct		
+di	NUM	2		
+hewteyî	NOUN	M plural (hewte M, -y- after a vowel)		matches the rule: hewte+y+î (D36)
+bi	ADP	with		"bi aye", "bi ma"
+aye	PRON	3sgf oblique		
+zaf	ADV			
+xebitîyaya	VERB	xebitîyayene pst.1sg		agrees with the engine; pst instead of the Turkish -mıştım plp
+û	CCONJ			
+ti	PRON	2sg direct		
+do	AUX	future particle		
+nika	ADV	time		
+ma	PRON	1pl		"bi ma"
+bêra	VERB	ameyene fut.2sgf		agrees with the engine
+çaye	NOUN	F, direct -e		
+na	DET	demonstrative feminine		"na dîyarîye"
+dîyarîye	NOUN	F		
+seba	ADP	for		
+to	PRON	2sg oblique		
+nîya	AUX	kopula neg 3sgf prs		agrees with the engine (kopula.tsv)
+min	PRON	1sg oblique, same pronoun as mi (linking n)		mi + n: n returns if the next word begins with a vowel (D36)
+a	AUX	kopula 3sgf prs		kopula.tsv
+labelê	CCONJ			
+kitab	NOUN	masculine		
+reyna zî	ADV	nevertheless		"reyna" ADV + "zî" PART
+erjîyaye	ADJ	F?		gender/ezafe unclear
+bî	AUX	kopula pst 3sgm		agrees with the engine (kopula.tsv)

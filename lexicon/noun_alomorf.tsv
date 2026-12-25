@@ -1,0 +1,8 @@
+cell_id	class_name	alt_suffix	dialect	example	source	status
+indef.sg.sade	M	êde	Vakur		Bingöl 2026 2.9.4 p. 84 (from Çiçek 2023)	allomorph; standard -êk (Kundo 2026-12-08)
+indef.sg.sade	M	êndê	Başûrî		Bingöl 2026 2.9.4 p. 84 (from Adabeyi 2005)	allomorph; standard -êk
+indef.sg.sade	F	ênda	Başûrî		Bingöl 2026 2.9.4 p. 84	allomorph, not generated (root rule unclear)
+indef.sg.sade	F	êkê	Merkez		Bingöl 2026 2.9.4 p. 84 (from Kaya 2016)	allomorph, not generated (kenêk root)
+def.pl.nam_obl	M	û	derlem		Allomorf in Zazaki ALOMORF_RAPORU §4 (VDD75: -û 2629, -ûn 2343, -on 1400)	allomorph, not generated (not linked to lexc)
+def.pl.nam_obl	M	ûn	derlem		Allomorf in Zazaki ALOMORF_RAPORU §4 (VDD75: -û 2629, -ûn 2343, -on 1400)	allomorph, not generated (not linked to lexc)
+def.pl.nam_obl	M	on	derlem		Allomorf in Zazaki ALOMORF_RAPORU §4 (VDD75: -û 2629, -ûn 2343, -on 1400)	allomorph, not generated (not linked to lexc)

@@ -1,0 +1,45 @@
+lemma	mood	cell	affirmative	negative	source
+wendene	şertî	sbj.1sg	eke biwana	eke nêwana	T102
+wendene	şertî	sbj.2sgm	eke biwanê	eke nêwanê	T102
+wendene	şertî	sbj.3sgm	eke biwano	eke nêwano	T102
+wendene	şertî	sbj.3sgf	eke biwano	eke nêwano	T102
+wendene	şertî	sbj.pl	eke biwanê	eke nêwanê	T102
+ameyene	şertî	sbj.1sg	eke bêra	eke nêra	T102
+ameyene	şertî	sbj.2sgm	eke bêrê	eke nêrê	T102
+ameyene	şertî	sbj.3sgm	eke bêro	eke nêro	T102
+ameyene	şertî	sbj.pl	eke bêrê	eke nêrê	T102
+wendene	şertî	prs.1sg	eke wanena	eke nêwanena	T100
+wendene	şertî	prs.2sgm	eke wanenê	eke nêwanenê	T100
+wendene	şertî	prs.3sgm	eke waneno	eke nêwaneno	T100
+wendene	şertî	prs.pl	eke wanenê	eke nêwanenê	T100
+ameyene	şertî	prs.1sg	eke yena	eke nêyena	T100
+ameyene	şertî	prs.pl	eke yenê	eke nêyenê	T100
+wendene	şertî	ipfv	eke wendêne	eke nêwendêne	T101
+şîyene	şertî	ipfv	eke şîyêne	eke nêşîyêne	T101
+werdene	şertî	fut.1sg	eke do biwera	eke do nêwera	T103
+werdene	şertî	fut.2sgm	eke do biwerê	eke do nêwerê	T103
+werdene	şertî	fut.3sgm	eke do biwero	eke do nêwero	T103
+werdene	şertî	fut.pl	eke do biwerê	eke do nêwerê	T103
+ameyene	şertî	fpf	eke do biameyêne	eke do nêameyêne	T104
+kerdene	şertî	pst.tr.objm	eke kerd	eke nêkerd	T105
+şîyene	şertî	pst.1sg	eke şîya	eke nêşîya	T105
+şîyene	şertî	pst.2sgm	eke şîyê	eke nêşîyê	T105
+şîyene	şertî	pst.pl	eke şîyê	eke nêşîyê	T105
+kewtene	şertî	prf.1sg	eke kewta	eke nêkewta	T106
+kewtene	şertî	prf.3sgm	eke kewto	eke nêkewto	T106
+kewtene	şertî	prf.pl	eke kewtê	eke nêkewtê	T106
+kewtene	şertî	plp.1sg	eke kewtbîya	eke nêkewtbîya	T107
+kewtene	şertî	plp.3sgm	eke kewtbî	eke nêkewtbî	T107 (D187: D29 standard; the Kırkan form eke kewtbîyo is a known exception, D25)
+werdene	waştişî	sbj.1sg	wa biwera	wa nêwera	T113
+werdene	waştişî	sbj.2sgm	wa biwerê	wa nêwerê	T113
+werdene	waştişî	sbj.3sgm	wa biwero	wa nêwero	T113
+ameyene	waştişî	sbj.1sg	wa bêra	wa nêra	T113
+ameyene	waştişî	sbj.3sgm	wa bêro	wa nêro	T113
+ameyene	waştişî	sbj.pl	wa bêrê	wa nêrê	T113
+wendene	waştişî	sbjipf	wa biwendêne	wa nêwendêne	T114
+şîyene	waştişî	sbjipf	wa bişîyêne	wa nêşîyêne	T114
+wendene	ganîyîye	sbj.1sg	ganî biwana	ganî nêwana	T119/T120
+wendene	ganîyîye	sbj.2sgm	ganî biwanê	ganî nêwanê	T119/T120
+wendene	ganîyîye	sbj.3sgm	ganî biwano	ganî nêwano	T119/T120
+wendene	ganîyîye	sbj.pl	ganî biwanê	ganî nêwanê	T119/T120
+kerdene	ganîyîye	sbjipf	ganî bikerdêne	ganî nêkerdêne	T121

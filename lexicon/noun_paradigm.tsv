@@ -1,0 +1,66 @@
+cell_id	class	def	number	rewş	strip	suffix
+def.sg.sade	F	Def	Sg	sade	e	
+def.sg.nam_sade	F	Def	Sg	nam_sade	e	a
+def.sg.nam_obl	F	Def	Sg	nam_obl	e	a
+def.sg.sif_sade	F	Def	Sg	sif_sade	e	a
+def.sg.sif_obl	F	Def	Sg	sif_obl	e	a
+def.sg.namite	F	Def	Sg	namite	e	
+def.sg.veng	F	Def	Sg	veng	e	ê
+def.pl.sade	F	Def	Pl	sade	e	î
+def.pl.nam_sade	F	Def	Pl	nam_sade	e	ê
+def.pl.nam_obl	F	Def	Pl	nam_obl	e	anê
+def.pl.sif_sade	F	Def	Pl	sif_sade	e	ê
+def.pl.sif_obl	F	Def	Pl	sif_obl	e	anê
+def.pl.namite	F	Def	Pl	namite	e	ê
+def.pl.veng	F	Def	Pl	veng	e	êno
+indef.sg.sade	F	Indef	Sg	sade	e	êke
+indef.sg.nam_sade	F	Indef	Sg	nam_sade	e	êka
+indef.sg.nam_obl	F	Indef	Sg	nam_obl	e	êka
+indef.sg.sif_sade	F	Indef	Sg	sif_sade	e	êka
+indef.sg.sif_obl	F	Indef	Sg	sif_obl	e	êka
+indef.sg.namite	F	Indef	Sg	namite	e	êke
+indef.pl.sade	F	Indef	Pl	sade	e	î
+indef.pl.nam_sade	F	Indef	Pl	nam_sade	e	ê
+indef.pl.nam_obl	F	Indef	Pl	nam_obl	e	anê
+indef.pl.sif_sade	F	Indef	Pl	sif_sade	e	ê
+indef.pl.sif_obl	F	Indef	Pl	sif_obl	e	anê
+indef.pl.namite	F	Indef	Pl	namite	e	an
+def.sg.sade	M	Def	Sg	sade		
+def.sg.nam_sade	M	Def	Sg	nam_sade		ê
+def.sg.nam_obl	M	Def	Sg	nam_obl		ê
+def.sg.sif_sade	M	Def	Sg	sif_sade		o
+def.sg.sif_obl	M	Def	Sg	sif_obl		ê
+def.sg.namite	M	Def	Sg	namite		î
+def.sg.veng	M	Def	Sg	veng		o
+def.pl.sade	M	Def	Pl	sade		î
+def.pl.nam_sade	M	Def	Pl	nam_sade		ê
+def.pl.nam_obl	M	Def	Pl	nam_obl		anê
+def.pl.sif_sade	M	Def	Pl	sif_sade		ê
+def.pl.sif_obl	M	Def	Pl	sif_obl		anê
+def.pl.namite	M	Def	Pl	namite		an
+def.pl.veng	M	Def	Pl	veng		êno
+indef.sg.sade	M	Indef	Sg	sade		êk
+indef.sg.nam_sade	M	Indef	Sg	nam_sade		êkê
+indef.sg.nam_obl	M	Indef	Sg	nam_obl		êkê
+indef.sg.sif_sade	M	Indef	Sg	sif_sade		êko
+indef.sg.sif_obl	M	Indef	Sg	sif_obl		êkê
+indef.sg.namite	M	Indef	Sg	namite		êkî
+indef.pl.sade	M	Indef	Pl	sade		î
+indef.pl.nam_sade	M	Indef	Pl	nam_sade		ê
+indef.pl.nam_obl	M	Indef	Pl	nam_obl		anê
+indef.pl.sif_sade	M	Indef	Pl	sif_sade		ê
+indef.pl.sif_obl	M	Indef	Pl	sif_obl		anê
+indef.pl.namite	M	Indef	Pl	namite		an
+def.pl.sade	K	Def	Pl	sade	î	
+def.pl.nam_sade	K	Def	Pl	nam_sade	î	ê
+def.pl.nam_obl	K	Def	Pl	nam_obl	î	anê
+def.pl.sif_sade	K	Def	Pl	sif_sade	î	ê
+def.pl.sif_obl	K	Def	Pl	sif_obl	î	anê
+def.pl.namite	K	Def	Pl	namite	î	an
+def.pl.veng	K	Def	Pl	veng	î	ênê
+indef.pl.sade	K	Indef	Pl	sade	î	
+indef.pl.nam_sade	K	Indef	Pl	nam_sade	î	ê
+indef.pl.nam_obl	K	Indef	Pl	nam_obl	î	anê
+indef.pl.sif_sade	K	Indef	Pl	sif_sade	î	ê
+indef.pl.sif_obl	K	Indef	Pl	sif_obl	î	anê
+indef.pl.namite	K	Indef	Pl	namite	î	an

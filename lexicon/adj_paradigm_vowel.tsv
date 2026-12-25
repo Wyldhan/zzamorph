@@ -1,0 +1,7 @@
+class_name	condition	rewş	number_gender	strip	suffix	source
+unlu	lemma sonu î, e, a, û, o, ê, u, i	sade	M			Kundo 2026-12-17 (adj_unlu_paradigm.tsv)
+unlu	lemma sonu î, e, a, û, o, ê, u, i	sade	F		ye	Kundo 2026-12-17 (feminine -ye decision; adj_unlu_paradigm.tsv)
+unlu	lemma sonu î, e, a, û, o, ê, u, i	sade	Pl		yî	Kundo 2026-12-17 (adj_unlu_paradigm.tsv)
+unlu	lemma sonu î, e, a, û, o, ê, u, i	obl	M			Kundo 2026-12-17 (adj_unlu_paradigm.tsv)
+unlu	lemma sonu î, e, a, û, o, ê, u, i	obl	F		ye	Kundo 2026-12-17 (feminine -ye decision; adj_unlu_paradigm.tsv)
+unlu	lemma sonu î, e, a, û, o, ê, u, i	obl	Pl		yan	Kundo 2026-12-17 (adj_unlu_paradigm.tsv)
