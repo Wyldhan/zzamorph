@@ -127,9 +127,9 @@ This work received no funding.
 
 ## Citation
 
-Yildizhan, V. (2026). *ZzaMorph: a finite-state morphological analyzer and generator for Zazaki* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25639025
+Yildizhan, V. (2026). *ZzaMorph: a finite-state morphological analyzer and generator for Zazaki* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25639025
 
-Structured citation metadata is in [`CITATION.cff`](CITATION.cff) (v1.0.0 DOI: [`10.5281/zenodo.25639026`](https://doi.org/10.5281/zenodo.25639026)).
+Structured citation metadata is in [`CITATION.cff`](CITATION.cff) (Concept DOI for all versions: [`10.5281/zenodo.25639025`](https://doi.org/10.5281/zenodo.25639025)).
 
 ## Licence
 

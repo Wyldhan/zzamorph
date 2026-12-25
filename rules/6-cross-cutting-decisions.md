@@ -26,7 +26,7 @@
 | K501 | dialect layer (D207, D213, D214) | A dialect form enters only on the basis of a source, with +Variant and Dialect features; it does not enter the standard layer. Entries without a source were removed. |  | Kilise, Sankus, DersimWest, DersimEast, Hezo, Hezan, CermikSiverek |
 | K502 | four subjunctive cells (D208) | sbjprf, sbjplp, dosbjprf, dosbjplp; forms without an attestation get Source=Unattested. | kerdbo, şîbîyayêne, do şîbo |  |
 | K503 | Demîr layer (D209) | Bahrî Demîr's verbs form a separate network (zza_demir), consulted only when the main engine gives no analysis. |  | +Source=Demir |
-| K504 | root in derivation (D210) | Feminine -e drops before a vowel-initial suffix; if neither the stripped root nor its -e form is in the dictionary, the word counts as a root. | dewe > dewij; guhdar (kök) |  |
+| K504 | root in derivation (D210) | Feminine -e drops before a vowel-initial suffix; if neither the stripped root nor its -e form is in the dictionary, the word counts as a root. | dewe > dewij; guhdar (root) |  |
 | K505 | linking roots to GXV (D211) | Gender and headword are checked against GXV; a feminine noun with a short indefinite -êk is +Var. | roje > rojêk | şewêk, saetêk (+Var) |
 | K506 | est and çin (D28, D215) | Both are adverbs only; the copula is written separately. | est o, çin a |  |
 | K507 | deme, sare, bendike (D215) | deme is an adverb; sare is a masculine and bendike a feminine noun. | deme, sare, bendike |  |
