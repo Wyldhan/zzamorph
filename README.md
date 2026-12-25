@@ -1,5 +1,7 @@
 # ZzaMorph: a rule-based morphological analyzer and generator for Zazaki
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639025.svg)](https://doi.org/10.5281/zenodo.25639025)
+
 **Dr. Veysel Yildizhan**, Project Manager and Coordinator
 ORCID: [0000-0002-0419-2789](https://orcid.org/0000-0002-0419-2789) · vyildizhan@outlook.com
 
@@ -118,6 +120,12 @@ The author is a member of the Vate Working Group, whose dictionary draft and ort
 ## Funding
 
 This work received no funding.
+
+## Citation
+
+Yildizhan, V. (2026). *ZzaMorph: a rule-based morphological analyzer and generator for Zazaki* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25639025
+
+Structured citation metadata is in [`CITATION.cff`](CITATION.cff) (v1.0.0 DOI: [`10.5281/zenodo.25639026`](https://doi.org/10.5281/zenodo.25639026)).
 
 ## Licence
 

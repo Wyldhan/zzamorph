@@ -7,6 +7,15 @@ authors:
     given-names: Veysel
     orcid: "https://orcid.org/0000-0002-0419-2789"
     email: vyildizhan@outlook.com
+repository-code: "https://github.com/Wyldhan/zzamorph"
+doi: 10.5281/zenodo.25639025
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25639025
+    description: Concept DOI (all versions)
+  - type: doi
+    value: 10.5281/zenodo.25639026
+    description: Version 1.0.0 DOI
 license: PolyForm-Noncommercial-1.0.0
 keywords: [Zazaki, Kirmancki, Dimilki, morphology, finite-state, HFST]
 version: 1.0.0
