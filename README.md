@@ -109,6 +109,10 @@ Tables, scripts, rules and `lexc` sources are in this repository. Transducers ca
 
 The study uses published and academic sources and a text corpus. It involved no experiments with human participants. Native-speaker judgments are those of the author.
 
+## Use of AI tools
+
+The author is a linguist; linguistic analysis, grammatical rules, lexicon curation, and native-speaker judgments are entirely the author's own work. Claude (Anthropic) was used as a coding assistant for writing and maintaining the software implementation (Python build scripts, tests, and the local web interface) under the author's direction and verification.
+
 ## Author contributions (CRediT)
 
 Veysel Yildizhan: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Writing – original draft, Writing – review and editing.
