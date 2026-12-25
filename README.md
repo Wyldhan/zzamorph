@@ -83,8 +83,8 @@ A limited version of our local web interface is in `site/`. The full service is 
 |---|---|
 | Most frequent 20,000 word types recognized | 14,930 (74.7%) |
 | Modal/mood reference forms (Kırkan, 2021) | 44/44 |
-| Object agreement reference forms | 36/36 |
-| Participle reference forms | 17/17 |
+| Object agreement reference forms | 17/17 |
+| Participle reference forms | 36/36 |
 
 The reference tables were derived while writing the rules. They guard against regressions and are not an independent evaluation. Coverage means that at least one analysis is returned, not that it is correct.
 
