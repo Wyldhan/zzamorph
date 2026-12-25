@@ -3,8 +3,6 @@
 **Dr. Veysel Yildizhan**, Project Manager and Coordinator
 ORCID: [0000-0002-0419-2789](https://orcid.org/0000-0002-0419-2789) · vyildizhan@outlook.com
 
-> Draft. Not yet released.
-
 Zazaki (also called Kirmanckî, Kirdkî and Dimilkî) is treated in this work as a Kurdic language/dialect.
 
 ## Abstract
@@ -103,7 +101,7 @@ ZzaMorph turns a corpus-based spelling checker into a documented finite-state mo
 
 ## Data availability
 
-Tables, scripts and rules are in this repository. Compiled transducers are attached to releases. The Vate corpus is not distributed; only counts derived from it are included.
+Tables, scripts, rules and `lexc` sources are in this repository. Transducers can be compiled from them with HFST. The Vate corpus is not distributed; only counts derived from it are included.
 
 ## Ethics
 
