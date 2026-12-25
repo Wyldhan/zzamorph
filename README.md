@@ -61,7 +61,7 @@ Standard forms follow the Vate orthography (Grûba Xebate ya Vateyî, 2023). A g
 
 ## 7. Variants and the standard
 
-*[Definition of "standard": to be written by the author.]*
+In this work, the standard follows the standardization recommendations of the Vate Working Group.
 
 In the current implementation a headword of the GXV draft counts as standard and everything else is a variant or dialect form. We build two sets of networks: a standard set and a full set. In the full set, non-standard analyses carry `Variant=` or `Dialect=` features.
 
