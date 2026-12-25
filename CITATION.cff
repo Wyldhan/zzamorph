@@ -16,6 +16,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25639026
     description: Version 1.0.0 DOI
+  - type: doi
+    value: 10.5281/zenodo.25639598
+    description: Version 1.0.1 DOI
 license: PolyForm-Noncommercial-1.0.0
 keywords: [Zazaki, Kirmancki, Dimilki, morphology, finite-state, HFST]
 version: 1.0.1
